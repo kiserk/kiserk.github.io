@@ -1,11 +1,23 @@
-name: Daily Surf Report
+name: Offshore Surf Alerts
 
 on:
   schedule:
     # 9:00 UTC = 5:00 AM EDT (summer) / 4:00 AM EST (winter)
     # Using 9 UTC to target 5am during EDT. Adjust to 10 UTC for EST if needed.
     - cron: '0 9 * * *'
+    # 23:00 UTC = 7:00 PM EDT / 6:00 PM EST: heads-up for tomorrow morning.
+    - cron: '0 23 * * *'
   workflow_dispatch: # Allow manual trigger for testing
+    inputs:
+      day:
+        description: Which day to report on
+        type: choice
+        options: [today, tomorrow]
+        default: today
+      force:
+        description: Send even if the wind is not offshore
+        type: boolean
+        default: false
 
 jobs:
   send-report:
@@ -22,4 +34,7 @@ jobs:
       - name: Send surf report
         run: node scripts/surf-report.mjs
         env:
+          # Only emails when dawn–noon wind is offshore (see surf-report.mjs).
+          REPORT_DAY: ${{ github.event.schedule == '0 23 * * *' && 'tomorrow' || inputs.day || 'today' }}
+          REPORT_FORCE: ${{ inputs.force && '1' || '0' }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

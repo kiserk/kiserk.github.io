@@ -14,6 +14,19 @@ const KMH_TO_MPH = 1 / 1.609;
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
+// REPORT_DAY=today (morning-of) or tomorrow (evening-before). The report is
+// only sent when the wind is forecast to be offshore during the dawn–noon
+// window of that day; REPORT_FORCE=1 sends regardless (for testing).
+const DAY_OFFSET = process.env.REPORT_DAY === 'tomorrow' ? 1 : 0;
+const FORCE = process.env.REPORT_FORCE === '1';
+const MIN_OFFSHORE_HOURS = 3; // of the 7 hourly rows (5 AM–11 AM)
+const TZ = 'America/New_York';
+
+// YYYY-MM-DD in New York time, offset by whole days from now.
+function nyDate(offset = 0) {
+  return new Date(Date.now() + offset * 86400000).toLocaleDateString('en-CA', { timeZone: TZ });
+}
+
 // Read the static Surfline snapshot written by surfline-snapshot.mjs, if fresh.
 function loadSurflineSnapshot() {
   try {
@@ -102,9 +115,7 @@ function formatTideTime(t) {
 }
 
 function yyyymmdd(offset = 0) {
-  const d = new Date();
-  d.setDate(d.getDate() + offset);
-  return d.toISOString().slice(0, 10).replace(/-/g, '');
+  return nyDate(offset).replace(/-/g, '');
 }
 
 async function fetchJSON(url) {
@@ -113,18 +124,18 @@ async function fetchJSON(url) {
   return res.json();
 }
 
-// Today's dawn-to-noon rows from a Surfline snapshot (face height + wind type).
-function buildSurflineHourly(snap) {
-  const tz = 'America/New_York';
-  const todayNY = new Date().toLocaleDateString('en-US', { timeZone: tz });
+// Target day's dawn-to-noon rows from a Surfline snapshot (face height + wind type).
+function buildSurflineHourly(snap, targetDate) {
+  const tz = TZ;
   const rows = [];
   for (const e of snap.hourly || []) {
     const d = new Date(e.timestamp * 1000);
-    if (d.toLocaleDateString('en-US', { timeZone: tz }) !== todayNY) continue;
+    if (d.toLocaleDateString('en-CA', { timeZone: tz }) !== targetDate) continue;
     const hour = parseInt(d.toLocaleString('en-US', { timeZone: tz, hour: 'numeric', hour12: false }), 10);
     if (hour < 5 || hour > 11) continue;
     const wType = e.windType || 'Cross';
     rows.push({
+      raw: e,
       hour,
       heightStr: `${e.surfMin}-${e.surfMax}ft`,
       windMph: e.windSpeed ?? 0,
@@ -138,14 +149,15 @@ function buildSurflineHourly(snap) {
 
 async function main() {
   const today = yyyymmdd(0);
-  const tomorrow = yyyymmdd(1);
+  const endDate = yyyymmdd(2);
+  const targetDate = nyDate(DAY_OFFSET);
 
   const urls = {
     marineDaily: `https://marine-api.open-meteo.com/v1/marine?latitude=${LAT}&longitude=${LON}&daily=wave_height_max,swell_wave_height_max,wave_period_max,wave_direction_dominant,swell_wave_direction_dominant&models=ncep_gfswave016&timezone=America%2FNew_York&forecast_days=8`,
-    marineHourly: `https://marine-api.open-meteo.com/v1/marine?latitude=${LAT}&longitude=${LON}&hourly=wave_height,swell_wave_height,wave_period,wave_direction,swell_wave_direction&models=ncep_gfswave016&timezone=America%2FNew_York&forecast_days=1`,
+    marineHourly: `https://marine-api.open-meteo.com/v1/marine?latitude=${LAT}&longitude=${LON}&hourly=wave_height,swell_wave_height,wave_period,wave_direction,swell_wave_direction&models=ncep_gfswave016&timezone=America%2FNew_York&forecast_days=2`,
     weatherDaily: `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&daily=wind_speed_10m_max,wind_direction_10m_dominant,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FNew_York&forecast_days=8`,
-    weatherHourly: `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&hourly=wind_speed_10m,wind_direction_10m&timezone=America%2FNew_York&forecast_days=1`,
-    tides: `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=${NOAA_STATION}&product=predictions&begin_date=${today}&end_date=${tomorrow}&datum=MLLW&time_zone=lst_ldt&units=english&interval=hilo&application=KarlKiserSurf&format=json`,
+    weatherHourly: `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&hourly=wind_speed_10m,wind_direction_10m&timezone=America%2FNew_York&forecast_days=2`,
+    tides: `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=${NOAA_STATION}&product=predictions&begin_date=${today}&end_date=${endDate}&datum=MLLW&time_zone=lst_ldt&units=english&interval=hilo&application=KarlKiserSurf&format=json`,
   };
 
   const results = await Promise.allSettled(
@@ -174,13 +186,13 @@ async function main() {
   const wh = data.weatherHourly?.hourly;
   const tides = data.tides?.predictions;
 
-  // Today's conditions from daily data (index 0)
-  const todayWaveHeight = md.wave_height_max[0];
-  const todaySwellHeight = md.swell_wave_height_max[0];
-  const todayPeriod = md.wave_period_max[0];
-  const todaySwellDir = md.swell_wave_direction_dominant[0];
-  const todayWindSpeed = wd ? kmhToMph(wd.wind_speed_10m_max[0]) : null;
-  const todayWindDir = wd ? wd.wind_direction_10m_dominant[0] : null;
+  // Target day's conditions from daily data (index = DAY_OFFSET)
+  const D = DAY_OFFSET;
+  const todayWaveHeight = md.wave_height_max[D];
+  const todayPeriod = md.wave_period_max[D];
+  const todaySwellDir = md.swell_wave_direction_dominant[D];
+  const todayWindSpeed = wd ? kmhToMph(wd.wind_speed_10m_max[D]) : null;
+  const todayWindDir = wd ? wd.wind_direction_10m_dominant[D] : null;
 
   const heightFt = metersToFeet(todayWaveHeight);
   const verdict = surfVerdict(todayWaveHeight, todayWindDir, todayPeriod);
@@ -199,8 +211,17 @@ async function main() {
 
   // Prefer Surfline's bathymetry-adjusted face height for the headline when fresh.
   const surfline = loadSurflineSnapshot();
-  if (surfline) {
-    const c = surfline.current;
+  const surflineRows = surfline ? buildSurflineHourly(surfline, targetDate) : [];
+  if (surfline && (DAY_OFFSET === 0 || surflineRows.length > 0)) {
+    let c = surfline.current;
+    if (DAY_OFFSET > 0) {
+      // "current" is right now; for tomorrow use the best dawn-window hour.
+      const best = surflineRows.reduce((a, b) => (b.score > a.score ? b : a));
+      c = { ...best.raw };
+      c.rating = c.ratingKey
+        ? c.ratingKey.toLowerCase().split('_').map((w) => (w === 'to' ? w : w[0].toUpperCase() + w.slice(1))).join(' ')
+        : null;
+    }
     usingSurfline = true;
     heightLo = c.surfMin;
     heightHi = c.surfMax;
@@ -219,8 +240,7 @@ async function main() {
   // Tides formatting
   let tideStr = '—';
   if (tides && tides.length > 0) {
-    const todayDateStr = new Date().toISOString().slice(0, 10);
-    const todayTides = tides.filter(t => t.t.startsWith(todayDateStr));
+    const todayTides = tides.filter(t => t.t.startsWith(targetDate));
     tideStr = todayTides
       .map(t => `${t.type === 'H' ? 'High' : 'Low'} ${formatTideTime(t.t)}`)
       .join(' · ') || '—';
@@ -229,11 +249,11 @@ async function main() {
   // Hourly breakdown (5 AM to noon) — prefer Surfline face height when fresh.
   let hourlyRows = [];
   if (usingSurfline) {
-    hourlyRows = buildSurflineHourly(surfline);
+    hourlyRows = surflineRows;
   }
   if (hourlyRows.length === 0 && mh && wh) {
     for (let h = 5; h <= 11; h++) {
-      const idx = h;
+      const idx = D * 24 + h;
       const waveH = metersToFeet(mh.wave_height[idx]);
       const windS = kmhToMph(wh.wind_speed_10m[idx]);
       const windD = wh.wind_direction_10m[idx];
@@ -259,9 +279,17 @@ async function main() {
     }
   }
 
-  // 7-day forecast (skip today = index 0, use 1-7)
+  // Offshore gate: only send when the dawn–noon wind is offshore.
+  const offshoreHours = hourlyRows.filter(r => r.windType === 'Offshore').length;
+  const dayName = DAY_OFFSET ? 'tomorrow' : 'today';
+  if (!FORCE && offshoreHours < MIN_OFFSHORE_HOURS) {
+    console.log(`Not sending: only ${offshoreHours}/${hourlyRows.length} dawn–noon hours offshore ${dayName} (${targetDate}); need ${MIN_OFFSHORE_HOURS}.`);
+    process.exit(0);
+  }
+
+  // Forecast after the target day (up to 7 days out)
   let forecastDays = [];
-  for (let i = 1; i < md.time.length && i <= 7; i++) {
+  for (let i = D + 1; i < md.time.length && i <= D + 7; i++) {
     const waveH = md.wave_height_max[i];
     const swellDir = md.swell_wave_direction_dominant[i];
     const period = md.wave_period_max[i];
@@ -286,11 +314,12 @@ async function main() {
   const bestDays = new Set(sortedScores.slice(0, 2).filter(d => d.score > 3).map(d => d.date));
 
   // Build subject line
-  const subject = `🌊 Rockaway ${headlineLabel} — ${heightLo}-${heightHi}ft ${swellCompass} @ ${displayPeriod}s`;
+  const subject = `🌊 Offshore ${DAY_OFFSET ? 'tomorrow' : 'today'}: Rockaway ${headlineLabel} — ${heightLo}-${heightHi}ft ${swellCompass} @ ${displayPeriod}s`;
 
   // Build HTML email
   const html = buildEmail({
-    date: formatDate(md.time[0]),
+    date: formatDate(md.time[D]),
+    dayLabel: DAY_OFFSET ? "Tomorrow's Conditions" : "Today's Conditions",
     heightLo, heightHi, swellCompass, displayPeriod,
     windCompass, todayWindSpeed, wt, wtSymbol,
     tideStr, verdict, humanRelation, surfSource, usingSurfline,
@@ -335,7 +364,7 @@ async function main() {
   if (errors.length) console.log(`  ⚠ Partial data — errors: ${errors.join('; ')}`);
 }
 
-function buildEmail({ date, heightLo, heightHi, swellCompass, displayPeriod, windCompass, todayWindSpeed, wt, wtSymbol, tideStr, verdict, humanRelation, surfSource, usingSurfline, hourlyRows, bestIdx, forecastDays, bestDays, errors }) {
+function buildEmail({ date, dayLabel, heightLo, heightHi, swellCompass, displayPeriod, windCompass, todayWindSpeed, wt, wtSymbol, tideStr, verdict, humanRelation, surfSource, usingSurfline, hourlyRows, bestIdx, forecastDays, bestDays, errors }) {
   const bg = '#0d1b2a';
   const text = '#e8e4df';
   const accent = '#5ba3d9';
@@ -398,7 +427,7 @@ ${divider}
 
 <!-- Today's Conditions -->
 <tr><td style="padding:20px 0 8px 0;">
-  <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:2px;color:${accent};text-transform:uppercase;">Today's Conditions</h2>
+  <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:2px;color:${accent};text-transform:uppercase;">${dayLabel}</h2>
 </td></tr>
 <tr><td style="padding:8px 0;">
   <table cellpadding="0" cellspacing="0" style="width:100%;">
@@ -437,7 +466,7 @@ ${divider}
 
 <!-- 7-Day Forecast -->
 <tr><td style="padding:20px 0 8px 0;">
-  <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:2px;color:${accent};text-transform:uppercase;">7-Day Look-Ahead</h2>
+  <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:2px;color:${accent};text-transform:uppercase;">Look-Ahead</h2>
 </td></tr>
 <tr><td style="padding:8px 0;">
   <table cellpadding="0" cellspacing="0" style="width:100%;">
