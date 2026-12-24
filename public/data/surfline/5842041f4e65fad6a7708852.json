@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:15:53.703Z",
+  "fetchedAt": "2026-12-24T15:49:19.912Z",
   "spotId": "5842041f4e65fad6a7708852",
   "source": "surfline",
   "location": {
@@ -12,854 +12,38 @@
     "temp": "F"
   },
   "current": {
-    "timestamp": 1797984000,
+    "timestamp": 1798128000,
     "utcOffset": -5,
-    "surfMin": 0,
-    "surfMax": 1,
-    "humanRelation": "Shin to knee",
-    "windSpeed": 8.4,
-    "windDirection": 137,
+    "surfMin": 8,
+    "surfMax": 10,
+    "humanRelation": "2x overhead",
+    "windSpeed": 44.5,
+    "windDirection": 150,
     "windType": "Onshore",
     "swell": {
-      "height": 0.8,
-      "period": 10,
-      "direction": 123
+      "height": 14,
+      "period": 11,
+      "direction": 156
     },
-    "ratingKey": "POOR",
-    "airTemp": 45,
-    "rating": "Poor",
-    "ratingValue": 1
+    "ratingKey": "VERY_POOR",
+    "airTemp": 55,
+    "rating": "Very Poor",
+    "ratingValue": 0
   },
   "hourly": [
-    {
-      "timestamp": 1797915600,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 13.8,
-      "windDirection": 291,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.5,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 43
-    },
-    {
-      "timestamp": 1797919200,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 8.9,
-      "windDirection": 298,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.4,
-        "period": 11,
-        "direction": 120
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
-    },
-    {
-      "timestamp": 1797922800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.8,
-      "windDirection": 285,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 43
-    },
-    {
-      "timestamp": 1797926400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11.3,
-      "windDirection": 273,
-      "windType": "Cross",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
-    },
-    {
-      "timestamp": 1797930000,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.3,
-      "windDirection": 281,
-      "windType": "Cross",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR",
-      "airTemp": 40
-    },
-    {
-      "timestamp": 1797933600,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11.2,
-      "windDirection": 283,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.1,
-        "period": 11,
-        "direction": 118
-      },
-      "ratingKey": "POOR",
-      "airTemp": 40
-    },
-    {
-      "timestamp": 1797937200,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 279,
-      "windType": "Cross",
-      "swell": {
-        "height": 1.1,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1797940800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.7,
-      "windDirection": 285,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1797944400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 8.8,
-      "windDirection": 308,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1,
-        "period": 11,
-        "direction": 120
-      },
-      "ratingKey": "POOR",
-      "airTemp": 38
-    },
-    {
-      "timestamp": 1797948000,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 9.3,
-      "windDirection": 320,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1797951600,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 8.7,
-      "windDirection": 338,
-      "windType": "Offshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR",
-      "airTemp": 40
-    },
-    {
-      "timestamp": 1797955200,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 7.4,
-      "windDirection": 6,
-      "windType": "Offshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR",
-      "airTemp": 41
-    },
-    {
-      "timestamp": 1797958800,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 3.8,
-      "windDirection": 18,
-      "windType": "Offshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 42
-    },
-    {
-      "timestamp": 1797962400,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 2.3,
-      "windDirection": 117,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR",
-      "airTemp": 42
-    },
-    {
-      "timestamp": 1797966000,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 4.4,
-      "windDirection": 157,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR",
-      "airTemp": 43
-    },
-    {
-      "timestamp": 1797969600,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 6.7,
-      "windDirection": 134,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 43
-    },
-    {
-      "timestamp": 1797973200,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 7.6,
-      "windDirection": 142,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 43
-    },
-    {
-      "timestamp": 1797976800,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 8.6,
-      "windDirection": 141,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.9,
-        "period": 11,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 44
-    },
-    {
-      "timestamp": 1797980400,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 8.7,
-      "windDirection": 138,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 44
-    },
-    {
-      "timestamp": 1797984000,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 8.4,
-      "windDirection": 137,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 45
-    },
-    {
-      "timestamp": 1797987600,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 8.9,
-      "windDirection": 137,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 45
-    },
-    {
-      "timestamp": 1797991200,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 9.6,
-      "windDirection": 143,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 46
-    },
-    {
-      "timestamp": 1797994800,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 10.2,
-      "windDirection": 140,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 123
-      },
-      "ratingKey": "POOR",
-      "airTemp": 46
-    },
-    {
-      "timestamp": 1797998400,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 12.3,
-      "windDirection": 146,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 124
-      },
-      "ratingKey": "POOR",
-      "airTemp": 47
-    },
-    {
-      "timestamp": 1798002000,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 14,
-      "windDirection": 136,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 124
-      },
-      "ratingKey": "POOR",
-      "airTemp": 48
-    },
-    {
-      "timestamp": 1798005600,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 14.2,
-      "windDirection": 142,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.7,
-        "period": 10,
-        "direction": 124
-      },
-      "ratingKey": "POOR",
-      "airTemp": 48
-    },
-    {
-      "timestamp": 1798009200,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 12.6,
-      "windDirection": 143,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 126
-      },
-      "ratingKey": "POOR",
-      "airTemp": 48
-    },
-    {
-      "timestamp": 1798012800,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 9.8,
-      "windDirection": 141,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 126
-      },
-      "ratingKey": "POOR",
-      "airTemp": 49
-    },
-    {
-      "timestamp": 1798016400,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 8.6,
-      "windDirection": 126,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 127
-      },
-      "ratingKey": "POOR",
-      "airTemp": 49
-    },
-    {
-      "timestamp": 1798020000,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 4.6,
-      "windDirection": 79,
-      "windType": "Cross",
-      "swell": {
-        "height": 0.8,
-        "period": 10,
-        "direction": 127
-      },
-      "ratingKey": "POOR",
-      "airTemp": 49
-    },
-    {
-      "timestamp": 1798023600,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 6.3,
-      "windDirection": 107,
-      "windType": "Onshore",
-      "swell": {
-        "height": 0.7,
-        "period": 10,
-        "direction": 128
-      },
-      "ratingKey": "POOR",
-      "airTemp": 49
-    },
-    {
-      "timestamp": 1798027200,
-      "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 5.3,
-      "windDirection": 106,
-      "windType": "Onshore",
-      "swell": {
-        "height": 2.1,
-        "period": 4,
-        "direction": 163
-      },
-      "ratingKey": "POOR",
-      "airTemp": 49
-    },
-    {
-      "timestamp": 1798030800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 13.6,
-      "windDirection": 142,
-      "windType": "Onshore",
-      "swell": {
-        "height": 2.6,
-        "period": 4,
-        "direction": 157
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798034400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 15.4,
-      "windDirection": 132,
-      "windType": "Onshore",
-      "swell": {
-        "height": 3.2,
-        "period": 4,
-        "direction": 157
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798038000,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 15.5,
-      "windDirection": 133,
-      "windType": "Onshore",
-      "swell": {
-        "height": 3.7,
-        "period": 5,
-        "direction": 158
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798041600,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 16.7,
-      "windDirection": 131,
-      "windType": "Onshore",
-      "swell": {
-        "height": 4.1,
-        "period": 5,
-        "direction": 158
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798045200,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 13.5,
-      "windDirection": 127,
-      "windType": "Onshore",
-      "swell": {
-        "height": 4.4,
-        "period": 5,
-        "direction": 157
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798048800,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 14.6,
-      "windDirection": 124,
-      "windType": "Onshore",
-      "swell": {
-        "height": 4.9,
-        "period": 5,
-        "direction": 156
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798052400,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 13.9,
-      "windDirection": 120,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.3,
-        "period": 6,
-        "direction": 156
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798056000,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to stomach",
-      "windSpeed": 14,
-      "windDirection": 126,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.5,
-        "period": 6,
-        "direction": 155
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798059600,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to stomach",
-      "windSpeed": 15.9,
-      "windDirection": 123,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.6,
-        "period": 6,
-        "direction": 154
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798063200,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to stomach",
-      "windSpeed": 17.8,
-      "windDirection": 120,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.6,
-        "period": 6,
-        "direction": 153
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798066800,
-      "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to stomach",
-      "windSpeed": 17.5,
-      "windDirection": 120,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.7,
-        "period": 6,
-        "direction": 152
-      },
-      "ratingKey": "POOR",
-      "airTemp": 50
-    },
-    {
-      "timestamp": 1798070400,
-      "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 14.4,
-      "windDirection": 119,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.8,
-        "period": 6,
-        "direction": 151
-      },
-      "ratingKey": "POOR",
-      "airTemp": 51
-    },
-    {
-      "timestamp": 1798074000,
-      "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 14.6,
-      "windDirection": 122,
-      "windType": "Onshore",
-      "swell": {
-        "height": 5.9,
-        "period": 6,
-        "direction": 151
-      },
-      "ratingKey": "POOR",
-      "airTemp": 51
-    },
-    {
-      "timestamp": 1798077600,
-      "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 15.6,
-      "windDirection": 121,
-      "windType": "Onshore",
-      "swell": {
-        "height": 6.1,
-        "period": 6,
-        "direction": 152
-      },
-      "ratingKey": "POOR",
-      "airTemp": 51
-    },
-    {
-      "timestamp": 1798081200,
-      "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 16.5,
-      "windDirection": 124,
-      "windType": "Onshore",
-      "swell": {
-        "height": 6.4,
-        "period": 6,
-        "direction": 155
-      },
-      "ratingKey": "POOR",
-      "airTemp": 51
-    },
-    {
-      "timestamp": 1798084800,
-      "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to shoulder",
-      "windSpeed": 19.2,
-      "windDirection": 133,
-      "windType": "Onshore",
-      "swell": {
-        "height": 6.8,
-        "period": 6,
-        "direction": 157
-      },
-      "ratingKey": "POOR",
-      "airTemp": 52
-    },
     {
       "timestamp": 1798088400,
       "utcOffset": -5,
       "surfMin": 4,
       "surfMax": 5,
       "humanRelation": "Chest to head",
-      "windSpeed": 22.9,
-      "windDirection": 140,
+      "windSpeed": 26.2,
+      "windDirection": 127,
       "windType": "Onshore",
       "swell": {
-        "height": 7.1,
-        "period": 7,
-        "direction": 157
+        "height": 7,
+        "period": 6,
+        "direction": 150
       },
       "ratingKey": "POOR",
       "airTemp": 52
@@ -868,18 +52,18 @@
       "timestamp": 1798092000,
       "utcOffset": -5,
       "surfMin": 4,
-      "surfMax": 5,
-      "humanRelation": "Chest to head",
-      "windSpeed": 24.3,
-      "windDirection": 136,
+      "surfMax": 6,
+      "humanRelation": "Chest to overhead",
+      "windSpeed": 24.1,
+      "windDirection": 119,
       "windType": "Onshore",
       "swell": {
-        "height": 7.5,
+        "height": 7.7,
         "period": 7,
-        "direction": 157
+        "direction": 148
       },
       "ratingKey": "POOR",
-      "airTemp": 52
+      "airTemp": 53
     },
     {
       "timestamp": 1798095600,
@@ -887,16 +71,16 @@
       "surfMin": 4,
       "surfMax": 6,
       "humanRelation": "Chest to 1ft overhead",
-      "windSpeed": 24.3,
-      "windDirection": 140,
+      "windSpeed": 28,
+      "windDirection": 133,
       "windType": "Onshore",
       "swell": {
         "height": 8.3,
         "period": 7,
-        "direction": 156
+        "direction": 151
       },
       "ratingKey": "POOR",
-      "airTemp": 52
+      "airTemp": 53
     },
     {
       "timestamp": 1798099200,
@@ -904,13 +88,13 @@
       "surfMin": 5,
       "surfMax": 7,
       "humanRelation": "Head to 2ft overhead",
-      "windSpeed": 27.7,
-      "windDirection": 138,
+      "windSpeed": 30.4,
+      "windDirection": 134,
       "windType": "Onshore",
       "swell": {
         "height": 9.1,
         "period": 8,
-        "direction": 156
+        "direction": 151
       },
       "ratingKey": "POOR",
       "airTemp": 53
@@ -921,15 +105,15 @@
       "surfMin": 6,
       "surfMax": 8,
       "humanRelation": "Overhead to well overhead",
-      "windSpeed": 25.3,
-      "windDirection": 136,
+      "windSpeed": 32.4,
+      "windDirection": 137,
       "windType": "Onshore",
       "swell": {
-        "height": 9.8,
+        "height": 9.9,
         "period": 8,
-        "direction": 155
+        "direction": 152
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 53
     },
     {
@@ -938,15 +122,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 27.8,
-      "windDirection": 131,
+      "windSpeed": 33.1,
+      "windDirection": 136,
       "windType": "Onshore",
       "swell": {
-        "height": 10.8,
+        "height": 11,
         "period": 8,
-        "direction": 155
+        "direction": 154
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 53
     },
     {
@@ -955,15 +139,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 25.8,
+      "windSpeed": 32.3,
       "windDirection": 138,
       "windType": "Onshore",
       "swell": {
-        "height": 12.2,
+        "height": 12,
         "period": 9,
         "direction": 156
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 53
     },
     {
@@ -972,15 +156,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 30.1,
-      "windDirection": 133,
+      "windSpeed": 33,
+      "windDirection": 138,
       "windType": "Onshore",
       "swell": {
         "height": 12.7,
-        "period": 9,
+        "period": 10,
         "direction": 157
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 53
     },
     {
@@ -989,15 +173,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 35.9,
-      "windDirection": 140,
+      "windSpeed": 35.3,
+      "windDirection": 142,
       "windType": "Onshore",
       "swell": {
-        "height": 13.3,
+        "height": 12.7,
         "period": 10,
-        "direction": 156
+        "direction": 157
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 54
     },
     {
@@ -1006,15 +190,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 37.9,
-      "windDirection": 140,
+      "windSpeed": 40,
+      "windDirection": 143,
       "windType": "Onshore",
       "swell": {
-        "height": 14.1,
+        "height": 12.5,
         "period": 10,
-        "direction": 157
+        "direction": 156
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 54
     },
     {
@@ -1023,16 +207,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 36.5,
-      "windDirection": 146,
+      "windSpeed": 34.9,
+      "windDirection": 144,
       "windType": "Onshore",
       "swell": {
-        "height": 15.2,
-        "period": 11,
-        "direction": 160
+        "height": 13.2,
+        "period": 10,
+        "direction": 154
       },
-      "ratingKey": "POOR",
-      "airTemp": 55
+      "ratingKey": "VERY_POOR",
+      "airTemp": 54
     },
     {
       "timestamp": 1798128000,
@@ -1040,15 +224,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 35.8,
-      "windDirection": 148,
+      "windSpeed": 44.5,
+      "windDirection": 150,
       "windType": "Onshore",
       "swell": {
-        "height": 15.4,
+        "height": 14,
         "period": 11,
-        "direction": 161
+        "direction": 156
       },
-      "ratingKey": "POOR",
+      "ratingKey": "VERY_POOR",
       "airTemp": 55
     },
     {
@@ -1057,13 +241,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 35.7,
-      "windDirection": 161,
+      "windSpeed": 23.3,
+      "windDirection": 171,
       "windType": "Onshore",
       "swell": {
-        "height": 14.4,
+        "height": 14.7,
         "period": 11,
-        "direction": 162
+        "direction": 158
       },
       "ratingKey": "POOR",
       "airTemp": 55
@@ -1074,16 +258,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 32.4,
-      "windDirection": 170,
+      "windSpeed": 20.9,
+      "windDirection": 161,
       "windType": "Onshore",
       "swell": {
-        "height": 13.3,
+        "height": 14.4,
         "period": 11,
-        "direction": 163
+        "direction": 161
       },
       "ratingKey": "POOR",
-      "airTemp": 55
+      "airTemp": 54
     },
     {
       "timestamp": 1798138800,
@@ -1091,16 +275,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 28.3,
-      "windDirection": 170,
+      "windSpeed": 21.6,
+      "windDirection": 174,
       "windType": "Onshore",
       "swell": {
-        "height": 12.6,
+        "height": 13.7,
         "period": 12,
-        "direction": 161
+        "direction": 162
       },
       "ratingKey": "POOR",
-      "airTemp": 55
+      "airTemp": 54
     },
     {
       "timestamp": 1798142400,
@@ -1108,11 +292,11 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 28.6,
-      "windDirection": 180,
+      "windSpeed": 22.6,
+      "windDirection": 177,
       "windType": "Onshore",
       "swell": {
-        "height": 12.2,
+        "height": 12.9,
         "period": 12,
         "direction": 160
       },
@@ -1125,16 +309,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 19,
-      "windDirection": 149,
+      "windSpeed": 28.4,
+      "windDirection": 174,
       "windType": "Onshore",
       "swell": {
-        "height": 12,
+        "height": 12.3,
         "period": 12,
-        "direction": 159
+        "direction": 158
       },
       "ratingKey": "POOR",
-      "airTemp": 56
+      "airTemp": 55
     },
     {
       "timestamp": 1798149600,
@@ -1142,13 +326,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 26,
-      "windDirection": 171,
+      "windSpeed": 26.9,
+      "windDirection": 175,
       "windType": "Onshore",
       "swell": {
-        "height": 11.4,
-        "period": 12,
-        "direction": 158
+        "height": 11.9,
+        "period": 11,
+        "direction": 157
       },
       "ratingKey": "POOR",
       "airTemp": 55
@@ -1159,16 +343,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 28.1,
-      "windDirection": 173,
+      "windSpeed": 25.8,
+      "windDirection": 165,
       "windType": "Onshore",
       "swell": {
-        "height": 10.8,
+        "height": 11.4,
         "period": 11,
-        "direction": 157
+        "direction": 156
       },
       "ratingKey": "POOR",
-      "airTemp": 56
+      "airTemp": 54
     },
     {
       "timestamp": 1798156800,
@@ -1176,16 +360,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 24.8,
+      "windSpeed": 23.4,
       "windDirection": 175,
       "windType": "Onshore",
       "swell": {
-        "height": 10.5,
+        "height": 10.9,
         "period": 11,
-        "direction": 156
+        "direction": 155
       },
       "ratingKey": "POOR",
-      "airTemp": 56
+      "airTemp": 54
     },
     {
       "timestamp": 1798160400,
@@ -1193,16 +377,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 23.3,
-      "windDirection": 173,
+      "windSpeed": 14.5,
+      "windDirection": 172,
       "windType": "Onshore",
       "swell": {
-        "height": 10.2,
-        "period": 11,
-        "direction": 155
+        "height": 10.3,
+        "period": 12,
+        "direction": 154
       },
       "ratingKey": "POOR",
-      "airTemp": 56
+      "airTemp": 54
     },
     {
       "timestamp": 1798164000,
@@ -1210,16 +394,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 17.9,
-      "windDirection": 175,
+      "windSpeed": 14.5,
+      "windDirection": 169,
       "windType": "Onshore",
       "swell": {
-        "height": 10,
-        "period": 11,
-        "direction": 154
+        "height": 9.8,
+        "period": 12,
+        "direction": 153
       },
       "ratingKey": "POOR",
-      "airTemp": 56
+      "airTemp": 54
     },
     {
       "timestamp": 1798167600,
@@ -1227,15 +411,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 16.4,
-      "windDirection": 279,
-      "windType": "Cross",
+      "windSpeed": 6.6,
+      "windDirection": 189,
+      "windType": "Onshore",
       "swell": {
-        "height": 10,
-        "period": 11,
-        "direction": 153
+        "height": 9.5,
+        "period": 12,
+        "direction": 152
       },
-      "ratingKey": "FAIR",
+      "ratingKey": "POOR",
       "airTemp": 54
     },
     {
@@ -1244,13 +428,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 14.3,
-      "windDirection": 308,
+      "windSpeed": 18.5,
+      "windDirection": 304,
       "windType": "Offshore",
       "swell": {
-        "height": 10.4,
-        "period": 11,
-        "direction": 153
+        "height": 9.4,
+        "period": 12,
+        "direction": 152
       },
       "ratingKey": "FAIR",
       "airTemp": 52
@@ -1261,13 +445,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 19.1,
-      "windDirection": 283,
+      "windSpeed": 16.2,
+      "windDirection": 295,
       "windType": "Offshore",
       "swell": {
-        "height": 10.8,
-        "period": 11,
-        "direction": 153
+        "height": 9.2,
+        "period": 12,
+        "direction": 152
       },
       "ratingKey": "FAIR",
       "airTemp": 50
@@ -1278,16 +462,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 11,
-      "windDirection": 297,
+      "windSpeed": 13.8,
+      "windDirection": 303,
       "windType": "Offshore",
       "swell": {
-        "height": 11.4,
-        "period": 13,
-        "direction": 153
+        "height": 9,
+        "period": 12,
+        "direction": 151
       },
       "ratingKey": "FAIR",
-      "airTemp": 50
+      "airTemp": 49
     },
     {
       "timestamp": 1798182000,
@@ -1295,13 +479,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 8.4,
-      "windDirection": 289,
-      "windType": "Offshore",
+      "windSpeed": 14.9,
+      "windDirection": 279,
+      "windType": "Cross",
       "swell": {
-        "height": 11.2,
-        "period": 13,
-        "direction": 152
+        "height": 9.1,
+        "period": 12,
+        "direction": 150
       },
       "ratingKey": "FAIR",
       "airTemp": 49
@@ -1312,13 +496,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 6.7,
-      "windDirection": 337,
+      "windSpeed": 17,
+      "windDirection": 287,
       "windType": "Offshore",
       "swell": {
-        "height": 10.8,
-        "period": 13,
-        "direction": 152
+        "height": 9.3,
+        "period": 12,
+        "direction": 150
       },
       "ratingKey": "FAIR",
       "airTemp": 48
@@ -1329,16 +513,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 13.1,
-      "windDirection": 275,
+      "windSpeed": 21,
+      "windDirection": 278,
       "windType": "Cross",
       "swell": {
-        "height": 10.3,
-        "period": 13,
-        "direction": 152
+        "height": 9.2,
+        "period": 12,
+        "direction": 150
       },
       "ratingKey": "FAIR",
-      "airTemp": 48
+      "airTemp": 47
     },
     {
       "timestamp": 1798192800,
@@ -1346,16 +530,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 13.8,
-      "windDirection": 287,
-      "windType": "Offshore",
+      "windSpeed": 19.1,
+      "windDirection": 271,
+      "windType": "Cross",
       "swell": {
-        "height": 9.8,
-        "period": 13,
-        "direction": 152
+        "height": 9.1,
+        "period": 12,
+        "direction": 150
       },
       "ratingKey": "FAIR",
-      "airTemp": 47
+      "airTemp": 46
     },
     {
       "timestamp": 1798196400,
@@ -1363,15 +547,15 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 21.4,
-      "windDirection": 250,
+      "windSpeed": 21,
+      "windDirection": 274,
       "windType": "Cross",
       "swell": {
-        "height": 9.4,
-        "period": 13,
-        "direction": 152
+        "height": 9,
+        "period": 12,
+        "direction": 150
       },
-      "ratingKey": "POOR_TO_FAIR",
+      "ratingKey": "FAIR",
       "airTemp": 44
     },
     {
@@ -1380,16 +564,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 20.9,
-      "windDirection": 270,
+      "windSpeed": 20.5,
+      "windDirection": 272,
       "windType": "Cross",
       "swell": {
-        "height": 9,
+        "height": 8.7,
         "period": 12,
-        "direction": 152
+        "direction": 150
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "ratingKey": "FAIR",
+      "airTemp": 42
     },
     {
       "timestamp": 1798203600,
@@ -1397,13 +581,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 16.5,
-      "windDirection": 263,
+      "windSpeed": 21.7,
+      "windDirection": 256,
       "windType": "Cross",
       "swell": {
-        "height": 8.6,
+        "height": 8.5,
         "period": 12,
-        "direction": 152
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
       "airTemp": 39
@@ -1414,16 +598,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 19.5,
-      "windDirection": 256,
+      "windSpeed": 20.8,
+      "windDirection": 259,
       "windType": "Cross",
       "swell": {
         "height": 8.2,
         "period": 12,
-        "direction": 152
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 39
     },
     {
       "timestamp": 1798210800,
@@ -1431,13 +615,13 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 21.4,
-      "windDirection": 261,
+      "windSpeed": 23.7,
+      "windDirection": 254,
       "windType": "Cross",
       "swell": {
         "height": 7.9,
         "period": 12,
-        "direction": 152
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
       "airTemp": 41
@@ -1448,16 +632,16 @@
       "surfMin": 8,
       "surfMax": 10,
       "humanRelation": "2x overhead",
-      "windSpeed": 22.9,
-      "windDirection": 264,
+      "windSpeed": 27.4,
+      "windDirection": 256,
       "windType": "Cross",
       "swell": {
-        "height": 7.5,
+        "height": 7.6,
         "period": 12,
-        "direction": 152
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 40
     },
     {
       "timestamp": 1798218000,
@@ -1465,16 +649,16 @@
       "surfMin": 6,
       "surfMax": 8,
       "humanRelation": "Overhead to well overhead",
-      "windSpeed": 23.5,
-      "windDirection": 264,
+      "windSpeed": 26.3,
+      "windDirection": 257,
       "windType": "Cross",
       "swell": {
-        "height": 7.2,
+        "height": 7.3,
         "period": 12,
-        "direction": 153
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 40
     },
     {
       "timestamp": 1798221600,
@@ -1482,16 +666,16 @@
       "surfMin": 6,
       "surfMax": 8,
       "humanRelation": "Overhead to well overhead",
-      "windSpeed": 23.3,
-      "windDirection": 262,
+      "windSpeed": 26.9,
+      "windDirection": 255,
       "windType": "Cross",
       "swell": {
-        "height": 6.7,
+        "height": 7,
         "period": 12,
-        "direction": 152
+        "direction": 151
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 40
     },
     {
       "timestamp": 1798225200,
@@ -1499,16 +683,16 @@
       "surfMin": 6,
       "surfMax": 8,
       "humanRelation": "Overhead to well overhead",
-      "windSpeed": 22.5,
-      "windDirection": 260,
+      "windSpeed": 26.4,
+      "windDirection": 253,
       "windType": "Cross",
       "swell": {
-        "height": 6.4,
+        "height": 6.8,
         "period": 12,
-        "direction": 152
+        "direction": 151
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 40
     },
     {
       "timestamp": 1798228800,
@@ -1516,11 +700,11 @@
       "surfMin": 6,
       "surfMax": 8,
       "humanRelation": "Overhead to well overhead",
-      "windSpeed": 22.2,
-      "windDirection": 253,
+      "windSpeed": 25.7,
+      "windDirection": 249,
       "windType": "Cross",
       "swell": {
-        "height": 6,
+        "height": 6.5,
         "period": 12,
         "direction": 152
       },
@@ -1530,14 +714,14 @@
     {
       "timestamp": 1798232400,
       "utcOffset": -5,
-      "surfMin": 5,
-      "surfMax": 7,
-      "humanRelation": "Head to 2ft overhead",
-      "windSpeed": 21.9,
-      "windDirection": 252,
+      "surfMin": 6,
+      "surfMax": 8,
+      "humanRelation": "Overhead to well overhead",
+      "windSpeed": 24.1,
+      "windDirection": 249,
       "windType": "Cross",
       "swell": {
-        "height": 5.7,
+        "height": 6.3,
         "period": 12,
         "direction": 152
       },
@@ -1550,11 +734,11 @@
       "surfMin": 5,
       "surfMax": 7,
       "humanRelation": "Head to 2ft overhead",
-      "windSpeed": 20.2,
-      "windDirection": 247,
+      "windSpeed": 23.7,
+      "windDirection": 244,
       "windType": "Cross",
       "swell": {
-        "height": 5.5,
+        "height": 5.9,
         "period": 12,
         "direction": 151
       },
@@ -1564,31 +748,31 @@
     {
       "timestamp": 1798239600,
       "utcOffset": -5,
-      "surfMin": 4,
-      "surfMax": 6,
-      "humanRelation": "Chest to 1ft overhead",
-      "windSpeed": 22.5,
-      "windDirection": 248,
+      "surfMin": 5,
+      "surfMax": 7,
+      "humanRelation": "Head to 2ft overhead",
+      "windSpeed": 22.9,
+      "windDirection": 245,
       "windType": "Cross",
       "swell": {
-        "height": 5.3,
+        "height": 5.7,
         "period": 12,
-        "direction": 151
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 39
     },
     {
       "timestamp": 1798243200,
       "utcOffset": -5,
-      "surfMin": 4,
-      "surfMax": 6,
-      "humanRelation": "Chest to 1ft overhead",
-      "windSpeed": 22.8,
-      "windDirection": 253,
+      "surfMin": 5,
+      "surfMax": 7,
+      "humanRelation": "Head to 2ft overhead",
+      "windSpeed": 23.2,
+      "windDirection": 243,
       "windType": "Cross",
       "swell": {
-        "height": 5,
+        "height": 5.5,
         "period": 11,
         "direction": 150
       },
@@ -1598,11 +782,62 @@
     {
       "timestamp": 1798246800,
       "utcOffset": -5,
+      "surfMin": 5,
+      "surfMax": 7,
+      "humanRelation": "Head to 2ft overhead",
+      "windSpeed": 22.9,
+      "windDirection": 242,
+      "windType": "Cross",
+      "swell": {
+        "height": 5.3,
+        "period": 11,
+        "direction": 150
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798250400,
+      "utcOffset": -5,
       "surfMin": 4,
       "surfMax": 6,
       "humanRelation": "Chest to 1ft overhead",
-      "windSpeed": 31.5,
-      "windDirection": 256,
+      "windSpeed": 23.5,
+      "windDirection": 239,
+      "windType": "Cross",
+      "swell": {
+        "height": 5.1,
+        "period": 11,
+        "direction": 151
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 38
+    },
+    {
+      "timestamp": 1798254000,
+      "utcOffset": -5,
+      "surfMin": 4,
+      "surfMax": 6,
+      "humanRelation": "Chest to overhead",
+      "windSpeed": 23.4,
+      "windDirection": 237,
+      "windType": "Cross",
+      "swell": {
+        "height": 5,
+        "period": 11,
+        "direction": 151
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 38
+    },
+    {
+      "timestamp": 1798257600,
+      "utcOffset": -5,
+      "surfMin": 4,
+      "surfMax": 6,
+      "humanRelation": "Chest to overhead",
+      "windSpeed": 22.4,
+      "windDirection": 240,
       "windType": "Cross",
       "swell": {
         "height": 4.8,
@@ -1613,72 +848,21 @@
       "airTemp": 38
     },
     {
-      "timestamp": 1798250400,
-      "utcOffset": -5,
-      "surfMin": 4,
-      "surfMax": 6,
-      "humanRelation": "Chest to overhead",
-      "windSpeed": 30.9,
-      "windDirection": 255,
-      "windType": "Cross",
-      "swell": {
-        "height": 4.7,
-        "period": 11,
-        "direction": 150
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1798254000,
-      "utcOffset": -5,
-      "surfMin": 4,
-      "surfMax": 6,
-      "humanRelation": "Chest to overhead",
-      "windSpeed": 30.3,
-      "windDirection": 249,
-      "windType": "Cross",
-      "swell": {
-        "height": 4.5,
-        "period": 11,
-        "direction": 150
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1798257600,
-      "utcOffset": -5,
-      "surfMin": 4,
-      "surfMax": 5,
-      "humanRelation": "Chest to head",
-      "windSpeed": 30.5,
-      "windDirection": 244,
-      "windType": "Cross",
-      "swell": {
-        "height": 4.4,
-        "period": 11,
-        "direction": 150
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
-    },
-    {
       "timestamp": 1798261200,
       "utcOffset": -5,
       "surfMin": 4,
-      "surfMax": 5,
-      "humanRelation": "Chest to head",
-      "windSpeed": 29.2,
-      "windDirection": 242,
+      "surfMax": 6,
+      "humanRelation": "Chest to overhead",
+      "windSpeed": 22.1,
+      "windDirection": 240,
       "windType": "Cross",
       "swell": {
-        "height": 4.3,
+        "height": 4.6,
         "period": 11,
         "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 37
     },
     {
       "timestamp": 1798264800,
@@ -1686,16 +870,16 @@
       "surfMin": 4,
       "surfMax": 5,
       "humanRelation": "Chest to head",
-      "windSpeed": 28.8,
-      "windDirection": 240,
+      "windSpeed": 21.7,
+      "windDirection": 238,
       "windType": "Cross",
       "swell": {
-        "height": 4.1,
+        "height": 4.5,
         "period": 11,
         "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 38
     },
     {
       "timestamp": 1798268400,
@@ -1703,50 +887,50 @@
       "surfMin": 4,
       "surfMax": 5,
       "humanRelation": "Chest to head",
-      "windSpeed": 26.5,
-      "windDirection": 236,
+      "windSpeed": 22.1,
+      "windDirection": 237,
       "windType": "Cross",
       "swell": {
-        "height": 4.1,
+        "height": 4.3,
         "period": 11,
-        "direction": 151
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 38
     },
     {
       "timestamp": 1798272000,
       "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to shoulder",
-      "windSpeed": 26.7,
-      "windDirection": 233,
-      "windType": "Onshore",
+      "surfMin": 4,
+      "surfMax": 5,
+      "humanRelation": "Chest to head",
+      "windSpeed": 20.8,
+      "windDirection": 235,
+      "windType": "Cross",
       "swell": {
-        "height": 3.9,
+        "height": 4.2,
         "period": 11,
-        "direction": 151
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 37
     },
     {
       "timestamp": 1798275600,
       "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to shoulder",
-      "windSpeed": 25.4,
-      "windDirection": 235,
+      "surfMin": 4,
+      "surfMax": 5,
+      "humanRelation": "Chest to head",
+      "windSpeed": 20.9,
+      "windDirection": 234,
       "windType": "Cross",
       "swell": {
-        "height": 3.8,
+        "height": 4.1,
         "period": 11,
-        "direction": 152
+        "direction": 150
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 37
     },
     {
       "timestamp": 1798279200,
@@ -1754,16 +938,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to shoulder",
-      "windSpeed": 24.7,
-      "windDirection": 237,
+      "windSpeed": 20.4,
+      "windDirection": 235,
       "windType": "Cross",
       "swell": {
-        "height": 3.7,
+        "height": 3.1,
         "period": 11,
-        "direction": 152
+        "direction": 137
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 37
     },
     {
       "timestamp": 1798282800,
@@ -1771,50 +955,50 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to shoulder",
-      "windSpeed": 24.9,
-      "windDirection": 237,
-      "windType": "Cross",
+      "windSpeed": 19.7,
+      "windDirection": 232,
+      "windType": "Onshore",
       "swell": {
-        "height": 3.5,
+        "height": 3.1,
         "period": 11,
-        "direction": 152
+        "direction": 138
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 37
     },
     {
       "timestamp": 1798286400,
       "utcOffset": -5,
       "surfMin": 3,
       "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 26,
-      "windDirection": 233,
-      "windType": "Cross",
+      "humanRelation": "Waist to shoulder",
+      "windSpeed": 19.9,
+      "windDirection": 232,
+      "windType": "Onshore",
       "swell": {
-        "height": 5.1,
-        "period": 6,
-        "direction": 208
+        "height": 3.2,
+        "period": 10,
+        "direction": 139
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 38
     },
     {
       "timestamp": 1798290000,
       "utcOffset": -5,
       "surfMin": 3,
       "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 27.2,
+      "humanRelation": "Waist to shoulder",
+      "windSpeed": 20.1,
       "windDirection": 230,
       "windType": "Onshore",
       "swell": {
-        "height": 5.2,
-        "period": 6,
-        "direction": 207
+        "height": 3.6,
+        "period": 10,
+        "direction": 146
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "airTemp": 38
     },
     {
       "timestamp": 1798293600,
@@ -1822,16 +1006,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 26.3,
-      "windDirection": 230,
+      "windSpeed": 20.7,
+      "windDirection": 229,
       "windType": "Onshore",
       "swell": {
-        "height": 5.3,
-        "period": 6,
-        "direction": 205
+        "height": 3.6,
+        "period": 10,
+        "direction": 147
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "airTemp": 39
     },
     {
       "timestamp": 1798297200,
@@ -1839,16 +1023,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 25.3,
-      "windDirection": 230,
+      "windSpeed": 19.4,
+      "windDirection": 232,
       "windType": "Onshore",
       "swell": {
-        "height": 5.2,
-        "period": 6,
-        "direction": 205
+        "height": 3.5,
+        "period": 10,
+        "direction": 147
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 43
+      "airTemp": 39
     },
     {
       "timestamp": 1798300800,
@@ -1856,16 +1040,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 24.4,
-      "windDirection": 235,
+      "windSpeed": 17.9,
+      "windDirection": 233,
       "windType": "Cross",
       "swell": {
-        "height": 5.2,
-        "period": 6,
-        "direction": 203
+        "height": 3.4,
+        "period": 10,
+        "direction": 147
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 45
+      "airTemp": 40
     },
     {
       "timestamp": 1798304400,
@@ -1873,16 +1057,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 22.4,
-      "windDirection": 235,
-      "windType": "Cross",
+      "windSpeed": 16.8,
+      "windDirection": 230,
+      "windType": "Onshore",
       "swell": {
-        "height": 5.1,
-        "period": 6,
-        "direction": 202
+        "height": 3.4,
+        "period": 10,
+        "direction": 148
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 46
+      "airTemp": 41
     },
     {
       "timestamp": 1798308000,
@@ -1890,16 +1074,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 20,
-      "windDirection": 238,
-      "windType": "Cross",
+      "windSpeed": 16.9,
+      "windDirection": 221,
+      "windType": "Onshore",
       "swell": {
-        "height": 4.9,
-        "period": 6,
-        "direction": 201
+        "height": 3.4,
+        "period": 10,
+        "direction": 148
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 48
+      "airTemp": 43
     },
     {
       "timestamp": 1798311600,
@@ -1907,16 +1091,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 19.2,
-      "windDirection": 234,
-      "windType": "Cross",
+      "windSpeed": 17.4,
+      "windDirection": 218,
+      "windType": "Onshore",
       "swell": {
-        "height": 4.7,
-        "period": 6,
-        "direction": 199
+        "height": 2.5,
+        "period": 10,
+        "direction": 136
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 48
+      "airTemp": 44
     },
     {
       "timestamp": 1798315200,
@@ -1924,16 +1108,16 @@
       "surfMin": 3,
       "surfMax": 4,
       "humanRelation": "Waist to chest",
-      "windSpeed": 18.7,
-      "windDirection": 232,
+      "windSpeed": 16.4,
+      "windDirection": 221,
       "windType": "Onshore",
       "swell": {
-        "height": 4.5,
-        "period": 6,
-        "direction": 197
+        "height": 2.5,
+        "period": 10,
+        "direction": 136
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "airTemp": 44
     },
     {
       "timestamp": 1798318800,
@@ -1941,16 +1125,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 18.5,
-      "windDirection": 224,
+      "windSpeed": 16.6,
+      "windDirection": 220,
       "windType": "Onshore",
       "swell": {
-        "height": 3.9,
-        "period": 6,
-        "direction": 201
+        "height": 3.1,
+        "period": 10,
+        "direction": 147
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "airTemp": 45
     },
     {
       "timestamp": 1798322400,
@@ -1958,16 +1142,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 19.2,
-      "windDirection": 222,
+      "windSpeed": 18.5,
+      "windDirection": 214,
       "windType": "Onshore",
       "swell": {
-        "height": 4.5,
-        "period": 7,
-        "direction": 191
+        "height": 2.9,
+        "period": 10,
+        "direction": 146
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "airTemp": 45
     },
     {
       "timestamp": 1798326000,
@@ -1975,33 +1159,33 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 18.4,
-      "windDirection": 223,
+      "windSpeed": 16.4,
+      "windDirection": 218,
       "windType": "Onshore",
       "swell": {
-        "height": 4.6,
-        "period": 8,
-        "direction": 188
+        "height": 2.8,
+        "period": 10,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 48
+      "airTemp": 45
     },
     {
       "timestamp": 1798329600,
       "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 19.4,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 16.4,
       "windDirection": 221,
       "windType": "Onshore",
       "swell": {
-        "height": 4,
-        "period": 6,
-        "direction": 197
+        "height": 2.7,
+        "period": 10,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 47
+      "airTemp": 45
     },
     {
       "timestamp": 1798333200,
@@ -2009,33 +1193,33 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 18.7,
-      "windDirection": 226,
+      "windSpeed": 15.6,
+      "windDirection": 217,
       "windType": "Onshore",
       "swell": {
-        "height": 3.9,
-        "period": 6,
-        "direction": 197
+        "height": 2.7,
+        "period": 10,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 47
+      "airTemp": 44
     },
     {
       "timestamp": 1798336800,
       "utcOffset": -5,
-      "surfMin": 3,
-      "surfMax": 4,
-      "humanRelation": "Waist to chest",
-      "windSpeed": 18.4,
-      "windDirection": 230,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 15.2,
+      "windDirection": 216,
       "windType": "Onshore",
       "swell": {
-        "height": 3.9,
-        "period": 6,
-        "direction": 197
+        "height": 2.6,
+        "period": 10,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 47
+      "airTemp": 44
     },
     {
       "timestamp": 1798340400,
@@ -2043,16 +1227,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 17.9,
-      "windDirection": 239,
-      "windType": "Cross",
+      "windSpeed": 14.2,
+      "windDirection": 217,
+      "windType": "Onshore",
       "swell": {
-        "height": 4.5,
-        "period": 7,
-        "direction": 190
+        "height": 2.6,
+        "period": 9,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 47
+      "airTemp": 44
     },
     {
       "timestamp": 1798344000,
@@ -2060,16 +1244,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 17.2,
-      "windDirection": 245,
-      "windType": "Cross",
+      "windSpeed": 13.5,
+      "windDirection": 222,
+      "windType": "Onshore",
       "swell": {
-        "height": 4.2,
-        "period": 7,
-        "direction": 193
+        "height": 2.6,
+        "period": 9,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 46
+      "airTemp": 43
     },
     {
       "timestamp": 1798347600,
@@ -2077,16 +1261,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 15.5,
-      "windDirection": 245,
-      "windType": "Cross",
+      "windSpeed": 12.6,
+      "windDirection": 225,
+      "windType": "Onshore",
       "swell": {
-        "height": 4,
-        "period": 8,
-        "direction": 188
+        "height": 2.6,
+        "period": 9,
+        "direction": 145
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 46
+      "airTemp": 43
     },
     {
       "timestamp": 1798351200,
@@ -2094,16 +1278,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 14.8,
-      "windDirection": 241,
-      "windType": "Cross",
+      "windSpeed": 10.5,
+      "windDirection": 223,
+      "windType": "Onshore",
       "swell": {
-        "height": 3.9,
-        "period": 7,
-        "direction": 191
+        "height": 2.6,
+        "period": 9,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 46
+      "airTemp": 42
     },
     {
       "timestamp": 1798354800,
@@ -2111,33 +1295,33 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to stomach",
-      "windSpeed": 14.5,
-      "windDirection": 239,
-      "windType": "Cross",
+      "windSpeed": 9.3,
+      "windDirection": 216,
+      "windType": "Onshore",
       "swell": {
-        "height": 3.8,
-        "period": 7,
-        "direction": 190
+        "height": 2.5,
+        "period": 9,
+        "direction": 144
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 45
+      "airTemp": 42
     },
     {
       "timestamp": 1798358400,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to stomach",
-      "windSpeed": 13.5,
-      "windDirection": 233,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 8.5,
+      "windDirection": 198,
       "windType": "Onshore",
       "swell": {
-        "height": 3.6,
-        "period": 7,
-        "direction": 189
+        "height": 3.8,
+        "period": 6,
+        "direction": 191
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 45
+      "airTemp": 42
     },
     {
       "timestamp": 1798362000,
@@ -2145,16 +1329,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 13.9,
-      "windDirection": 225,
+      "windSpeed": 9.7,
+      "windDirection": 191,
       "windType": "Onshore",
       "swell": {
-        "height": 3.4,
-        "period": 7,
-        "direction": 189
+        "height": 4,
+        "period": 6,
+        "direction": 190
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 45
+      "airTemp": 42
     },
     {
       "timestamp": 1798365600,
@@ -2162,67 +1346,67 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 13.6,
-      "windDirection": 233,
+      "windSpeed": 8.3,
+      "windDirection": 192,
       "windType": "Onshore",
       "swell": {
-        "height": 3.4,
-        "period": 7,
-        "direction": 188
+        "height": 4.2,
+        "period": 6,
+        "direction": 191
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 45
+      "airTemp": 42
     },
     {
       "timestamp": 1798369200,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 12,
-      "windDirection": 239,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 7.9,
+      "windDirection": 200,
+      "windType": "Onshore",
       "swell": {
-        "height": 3.3,
-        "period": 7,
-        "direction": 187
+        "height": 4.4,
+        "period": 6,
+        "direction": 191
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
     },
     {
       "timestamp": 1798372800,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 11.2,
-      "windDirection": 246,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 8.3,
+      "windDirection": 193,
+      "windType": "Onshore",
       "swell": {
-        "height": 3,
-        "period": 7,
-        "direction": 187
+        "height": 4.6,
+        "period": 6,
+        "direction": 189
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
     },
     {
       "timestamp": 1798376400,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 11.2,
-      "windDirection": 246,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 6.9,
+      "windDirection": 192,
+      "windType": "Onshore",
       "swell": {
-        "height": 2.8,
-        "period": 7,
+        "height": 4.7,
+        "period": 6,
         "direction": 187
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
     },
     {
       "timestamp": 1798380000,
@@ -2230,32 +1414,32 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 11.2,
-      "windDirection": 246,
-      "windType": "Cross",
+      "windSpeed": 6.5,
+      "windDirection": 192,
+      "windType": "Onshore",
       "swell": {
-        "height": 2.8,
-        "period": 7,
-        "direction": 184
+        "height": 4.8,
+        "period": 6,
+        "direction": 187
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
     },
     {
       "timestamp": 1798383600,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 7.9,
-      "windDirection": 253,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 6.7,
+      "windDirection": 182,
+      "windType": "Onshore",
       "swell": {
-        "height": 2.8,
-        "period": 7,
-        "direction": 183
+        "height": 4.9,
+        "period": 6,
+        "direction": 185
       },
-      "ratingKey": "FAIR",
+      "ratingKey": "POOR_TO_FAIR",
       "airTemp": 45
     },
     {
@@ -2263,65 +1447,65 @@
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 7.9,
-      "windDirection": 253,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 7.5,
+      "windDirection": 187,
+      "windType": "Onshore",
       "swell": {
-        "height": 2.2,
-        "period": 9,
-        "direction": 141
+        "height": 4.7,
+        "period": 6,
+        "direction": 185
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 46
     },
     {
       "timestamp": 1798390800,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 7.9,
-      "windDirection": 253,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 7.4,
+      "windDirection": 185,
+      "windType": "Onshore",
       "swell": {
-        "height": 2.1,
-        "period": 9,
-        "direction": 139
+        "height": 4.5,
+        "period": 6,
+        "direction": 186
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 47
     },
     {
       "timestamp": 1798394400,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 3.5,
-      "windDirection": 263,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 9.6,
+      "windDirection": 176,
+      "windType": "Onshore",
       "swell": {
-        "height": 2.1,
-        "period": 9,
-        "direction": 138
+        "height": 4.2,
+        "period": 6,
+        "direction": 186
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
     },
     {
       "timestamp": 1798398000,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 3.5,
-      "windDirection": 263,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 10.7,
+      "windDirection": 268,
       "windType": "Cross",
       "swell": {
-        "height": 2.1,
-        "period": 9,
-        "direction": 139
+        "height": 3.9,
+        "period": 7,
+        "direction": 184
       },
       "ratingKey": "FAIR",
       "airTemp": 45
@@ -2329,19 +1513,19 @@
     {
       "timestamp": 1798401600,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 3.5,
-      "windDirection": 263,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 4.7,
+      "windDirection": 269,
       "windType": "Cross",
       "swell": {
-        "height": 2.1,
-        "period": 9,
-        "direction": 138
+        "height": 3.6,
+        "period": 7,
+        "direction": 180
       },
       "ratingKey": "FAIR",
-      "airTemp": 45
+      "airTemp": 44
     },
     {
       "timestamp": 1798405200,
@@ -2349,16 +1533,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 7,
-      "windDirection": 133,
-      "windType": "Onshore",
+      "windSpeed": 5.1,
+      "windDirection": 358,
+      "windType": "Offshore",
       "swell": {
-        "height": 2,
-        "period": 9,
-        "direction": 135
+        "height": 3.2,
+        "period": 6,
+        "direction": 180
       },
       "ratingKey": "FAIR",
-      "airTemp": 47
+      "airTemp": 44
     },
     {
       "timestamp": 1798408800,
@@ -2366,16 +1550,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 7,
-      "windDirection": 133,
-      "windType": "Onshore",
+      "windSpeed": 11.4,
+      "windDirection": 40,
+      "windType": "Offshore",
       "swell": {
-        "height": 2,
-        "period": 9,
-        "direction": 135
+        "height": 3.1,
+        "period": 6,
+        "direction": 177
       },
       "ratingKey": "FAIR",
-      "airTemp": 47
+      "airTemp": 44
     },
     {
       "timestamp": 1798412400,
@@ -2383,16 +1567,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 7,
-      "windDirection": 133,
-      "windType": "Onshore",
+      "windSpeed": 8.5,
+      "windDirection": 21,
+      "windType": "Offshore",
       "swell": {
-        "height": 2,
-        "period": 9,
-        "direction": 136
+        "height": 3,
+        "period": 7,
+        "direction": 175
       },
       "ratingKey": "FAIR",
-      "airTemp": 47
+      "airTemp": 44
     },
     {
       "timestamp": 1798416000,
@@ -2400,16 +1584,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 11.7,
-      "windDirection": 131,
-      "windType": "Onshore",
+      "windSpeed": 14.2,
+      "windDirection": 18,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.1,
-        "period": 9,
-        "direction": 137
+        "height": 2.8,
+        "period": 7,
+        "direction": 176
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "ratingKey": "FAIR",
+      "airTemp": 44
     },
     {
       "timestamp": 1798419600,
@@ -2417,16 +1601,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 11.7,
-      "windDirection": 131,
-      "windType": "Onshore",
+      "windSpeed": 18.2,
+      "windDirection": 15,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.1,
+        "height": 2.6,
         "period": 9,
-        "direction": 135
+        "direction": 137
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "ratingKey": "FAIR",
+      "airTemp": 43
     },
     {
       "timestamp": 1798423200,
@@ -2434,50 +1618,50 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 11.7,
-      "windDirection": 131,
-      "windType": "Onshore",
+      "windSpeed": 21.5,
+      "windDirection": 359,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.9,
+        "height": 2.6,
         "period": 9,
         "direction": 137
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "ratingKey": "FAIR",
+      "airTemp": 41
     },
     {
       "timestamp": 1798426800,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.5,
-      "windDirection": 189,
-      "windType": "Onshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 21.6,
+      "windDirection": 342,
+      "windType": "Offshore",
       "swell": {
-        "height": 2,
+        "height": 2.2,
         "period": 9,
         "direction": 134
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798430400,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.5,
-      "windDirection": 189,
-      "windType": "Onshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.1,
+      "windDirection": 344,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.6,
-        "period": 5,
-        "direction": 181
+        "height": 2.1,
+        "period": 9,
+        "direction": 133
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "ratingKey": "FAIR",
+      "airTemp": 38
     },
     {
       "timestamp": 1798434000,
@@ -2485,16 +1669,16 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 12.5,
-      "windDirection": 189,
-      "windType": "Onshore",
+      "windSpeed": 25.6,
+      "windDirection": 343,
+      "windType": "Offshore",
       "swell": {
-        "height": 3.1,
-        "period": 6,
-        "direction": 179
+        "height": 2.4,
+        "period": 8,
+        "direction": 134
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 49
+      "ratingKey": "FAIR",
+      "airTemp": 38
     },
     {
       "timestamp": 1798437600,
@@ -2502,251 +1686,251 @@
       "surfMin": 2,
       "surfMax": 3,
       "humanRelation": "Thigh to waist",
-      "windSpeed": 12.7,
-      "windDirection": 244,
-      "windType": "Cross",
+      "windSpeed": 31.7,
+      "windDirection": 328,
+      "windType": "Offshore",
       "swell": {
-        "height": 3.4,
-        "period": 6,
-        "direction": 177
+        "height": 2.8,
+        "period": 8,
+        "direction": 134
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 46
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798441200,
       "utcOffset": -5,
       "surfMin": 2,
       "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 12.7,
-      "windDirection": 244,
-      "windType": "Cross",
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 27.4,
+      "windDirection": 296,
+      "windType": "Offshore",
       "swell": {
-        "height": 3.5,
-        "period": 6,
-        "direction": 177
+        "height": 3.7,
+        "period": 8,
+        "direction": 143
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 46
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798444800,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 12.7,
-      "windDirection": 244,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 34,
+      "windDirection": 309,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.4,
-        "period": 7,
-        "direction": 152
+        "height": 3.3,
+        "period": 8,
+        "direction": 128
       },
       "ratingKey": "FAIR",
-      "airTemp": 46
+      "airTemp": 39
     },
     {
       "timestamp": 1798448400,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 7.7,
-      "windDirection": 250,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to shoulder",
+      "windSpeed": 37.1,
+      "windDirection": 310,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.7,
-        "period": 6,
-        "direction": 190
+        "height": 3.5,
+        "period": 8,
+        "direction": 127
       },
       "ratingKey": "FAIR",
-      "airTemp": 45
+      "airTemp": 39
     },
     {
       "timestamp": 1798452000,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 7.7,
-      "windDirection": 250,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to shoulder",
+      "windSpeed": 40.1,
+      "windDirection": 311,
+      "windType": "Offshore",
       "swell": {
-        "height": 3.3,
-        "period": 6,
-        "direction": 176
+        "height": 4.2,
+        "period": 8,
+        "direction": 136
       },
       "ratingKey": "FAIR",
-      "airTemp": 45
+      "airTemp": 40
     },
     {
       "timestamp": 1798455600,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 7.7,
-      "windDirection": 250,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 41.8,
+      "windDirection": 309,
+      "windType": "Offshore",
       "swell": {
-        "height": 3.2,
-        "period": 6,
-        "direction": 176
+        "height": 3.9,
+        "period": 8,
+        "direction": 135
       },
       "ratingKey": "FAIR",
-      "airTemp": 45
+      "airTemp": 38
     },
     {
       "timestamp": 1798459200,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 11.9,
-      "windDirection": 261,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 41.2,
+      "windDirection": 311,
+      "windType": "Offshore",
       "swell": {
-        "height": 3.1,
-        "period": 6,
-        "direction": 177
+        "height": 3.6,
+        "period": 8,
+        "direction": 134
       },
       "ratingKey": "FAIR",
-      "airTemp": 45
+      "airTemp": 38
     },
     {
       "timestamp": 1798462800,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 11.9,
-      "windDirection": 261,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 41,
+      "windDirection": 307,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.8,
-        "period": 6,
-        "direction": 182
+        "height": 3.4,
+        "period": 9,
+        "direction": 134
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 40
     },
     {
       "timestamp": 1798466400,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 11.9,
-      "windDirection": 261,
-      "windType": "Cross",
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 40,
+      "windDirection": 304,
+      "windType": "Offshore",
       "swell": {
-        "height": 2.8,
-        "period": 6,
-        "direction": 183
+        "height": 3.2,
+        "period": 9,
+        "direction": 133
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 40
     },
     {
       "timestamp": 1798470000,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 15.1,
-      "windDirection": 305,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 39.4,
+      "windDirection": 300,
       "windType": "Offshore",
       "swell": {
-        "height": 2,
+        "height": 3.2,
         "period": 9,
-        "direction": 132
+        "direction": 131
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 40
     },
     {
       "timestamp": 1798473600,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 15.1,
-      "windDirection": 305,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 38.8,
+      "windDirection": 299,
       "windType": "Offshore",
       "swell": {
-        "height": 2.5,
-        "period": 6,
-        "direction": 183
+        "height": 3.2,
+        "period": 9,
+        "direction": 131
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 41
     },
     {
       "timestamp": 1798477200,
       "utcOffset": -5,
-      "surfMin": 2,
-      "surfMax": 3,
-      "humanRelation": "Thigh to waist",
-      "windSpeed": 15.1,
-      "windDirection": 305,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 37.8,
+      "windDirection": 299,
       "windType": "Offshore",
       "swell": {
-        "height": 2.4,
-        "period": 6,
-        "direction": 183
+        "height": 3.2,
+        "period": 10,
+        "direction": 130
       },
-      "ratingKey": "FAIR",
-      "airTemp": 45
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 42
     },
     {
       "timestamp": 1798480800,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.6,
-      "windDirection": 332,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 34,
+      "windDirection": 295,
       "windType": "Offshore",
       "swell": {
-        "height": 2.3,
-        "period": 6,
-        "direction": 184
+        "height": 3.1,
+        "period": 10,
+        "direction": 131
       },
-      "ratingKey": "FAIR",
-      "airTemp": 43
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 42
     },
     {
       "timestamp": 1798484400,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.6,
-      "windDirection": 332,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 32.1,
+      "windDirection": 289,
       "windType": "Offshore",
       "swell": {
-        "height": 1.9,
-        "period": 9,
-        "direction": 132
+        "height": 3,
+        "period": 10,
+        "direction": 129
       },
-      "ratingKey": "FAIR",
+      "ratingKey": "POOR_TO_FAIR",
       "airTemp": 43
     },
     {
       "timestamp": 1798488000,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.6,
-      "windDirection": 332,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 32.9,
+      "windDirection": 286,
       "windType": "Offshore",
       "swell": {
-        "height": 2,
-        "period": 9,
-        "direction": 133
+        "height": 2.8,
+        "period": 10,
+        "direction": 130
       },
       "ratingKey": "POOR_TO_FAIR",
       "airTemp": 43
@@ -2754,67 +1938,67 @@
     {
       "timestamp": 1798491600,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 15.2,
-      "windDirection": 333,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 33.1,
+      "windDirection": 284,
       "windType": "Offshore",
       "swell": {
-        "height": 2,
-        "period": 9,
-        "direction": 131
+        "height": 2.7,
+        "period": 10,
+        "direction": 130
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 44
+      "airTemp": 42
     },
     {
       "timestamp": 1798495200,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 15.2,
-      "windDirection": 333,
-      "windType": "Offshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 34.2,
+      "windDirection": 282,
+      "windType": "Cross",
       "swell": {
-        "height": 2,
-        "period": 9,
-        "direction": 132
+        "height": 2.5,
+        "period": 10,
+        "direction": 133
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 44
+      "airTemp": 42
     },
     {
       "timestamp": 1798498800,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 15.2,
-      "windDirection": 333,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 31.9,
+      "windDirection": 285,
       "windType": "Offshore",
       "swell": {
-        "height": 2.1,
-        "period": 8,
-        "direction": 132
+        "height": 2.2,
+        "period": 10,
+        "direction": 131
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 44
+      "airTemp": 42
     },
     {
       "timestamp": 1798502400,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 21,
-      "windDirection": 326,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 30.2,
+      "windDirection": 290,
       "windType": "Offshore",
       "swell": {
         "height": 2.1,
-        "period": 8,
-        "direction": 132
+        "period": 10,
+        "direction": 131
       },
       "ratingKey": "POOR_TO_FAIR",
       "airTemp": 42
@@ -2822,19 +2006,19 @@
     {
       "timestamp": 1798506000,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 21,
-      "windDirection": 326,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 29.2,
+      "windDirection": 291,
       "windType": "Offshore",
       "swell": {
-        "height": 2.1,
-        "period": 8,
-        "direction": 131
+        "height": 2,
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "airTemp": 41
     },
     {
       "timestamp": 1798509600,
@@ -2842,33 +2026,33 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 21,
-      "windDirection": 326,
+      "windSpeed": 27.7,
+      "windDirection": 291,
       "windType": "Offshore",
       "swell": {
-        "height": 1.8,
-        "period": 8,
+        "height": 1.9,
+        "period": 10,
         "direction": 131
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "airTemp": 40
     },
     {
       "timestamp": 1798513200,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.2,
-      "windDirection": 329,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 26.1,
+      "windDirection": 292,
       "windType": "Offshore",
       "swell": {
         "height": 1.8,
-        "period": 8,
-        "direction": 130
+        "period": 10,
+        "direction": 131
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 39
     },
     {
       "timestamp": 1798516800,
@@ -2876,16 +2060,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 17.2,
-      "windDirection": 329,
+      "windSpeed": 25.2,
+      "windDirection": 292,
       "windType": "Offshore",
       "swell": {
         "height": 1.8,
-        "period": 8,
+        "period": 10,
         "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 38
     },
     {
       "timestamp": 1798520400,
@@ -2893,16 +2077,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 17.2,
-      "windDirection": 329,
+      "windSpeed": 23.8,
+      "windDirection": 292,
       "windType": "Offshore",
       "swell": {
-        "height": 1.6,
-        "period": 8,
+        "height": 1.8,
+        "period": 10,
         "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "airTemp": 38
     },
     {
       "timestamp": 1798524000,
@@ -2910,16 +2094,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.8,
-      "windDirection": 320,
+      "windSpeed": 23.5,
+      "windDirection": 289,
       "windType": "Offshore",
       "swell": {
-        "height": 1.6,
+        "height": 1.8,
         "period": 10,
-        "direction": 135
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 37
     },
     {
       "timestamp": 1798527600,
@@ -2927,16 +2111,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.8,
-      "windDirection": 320,
+      "windSpeed": 23.5,
+      "windDirection": 289,
       "windType": "Offshore",
       "swell": {
         "height": 1.8,
         "period": 10,
-        "direction": 131
+        "direction": 133
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 37
     },
     {
       "timestamp": 1798531200,
@@ -2944,16 +2128,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.8,
-      "windDirection": 320,
+      "windSpeed": 23.5,
+      "windDirection": 289,
       "windType": "Offshore",
       "swell": {
-        "height": 1.8,
+        "height": 1.7,
         "period": 10,
-        "direction": 131
+        "direction": 133
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 37
     },
     {
       "timestamp": 1798534800,
@@ -2961,16 +2145,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.4,
-      "windDirection": 318,
+      "windSpeed": 21.2,
+      "windDirection": 294,
       "windType": "Offshore",
       "swell": {
         "height": 1.7,
         "period": 10,
-        "direction": 130
+        "direction": 133
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 36
     },
     {
       "timestamp": 1798538400,
@@ -2978,16 +2162,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.4,
-      "windDirection": 318,
+      "windSpeed": 21.2,
+      "windDirection": 294,
       "windType": "Offshore",
       "swell": {
         "height": 1.7,
-        "period": 9,
-        "direction": 131
+        "period": 10,
+        "direction": 133
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 36
     },
     {
       "timestamp": 1798542000,
@@ -2995,16 +2179,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.4,
-      "windDirection": 318,
+      "windSpeed": 21.2,
+      "windDirection": 294,
       "windType": "Offshore",
       "swell": {
-        "height": 1.7,
-        "period": 9,
-        "direction": 130
+        "height": 1.6,
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 36
     },
     {
       "timestamp": 1798545600,
@@ -3012,16 +2196,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.2,
-      "windDirection": 313,
+      "windSpeed": 17.3,
+      "windDirection": 301,
       "windType": "Offshore",
       "swell": {
-        "height": 1.7,
-        "period": 9,
-        "direction": 129
+        "height": 1.6,
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 35
     },
     {
       "timestamp": 1798549200,
@@ -3029,16 +2213,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.2,
-      "windDirection": 313,
+      "windSpeed": 17.3,
+      "windDirection": 301,
       "windType": "Offshore",
       "swell": {
         "height": 1.6,
-        "period": 9,
-        "direction": 128
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 35
     },
     {
       "timestamp": 1798552800,
@@ -3046,16 +2230,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.2,
-      "windDirection": 313,
+      "windSpeed": 17.3,
+      "windDirection": 301,
       "windType": "Offshore",
       "swell": {
-        "height": 1.6,
-        "period": 9,
-        "direction": 128
+        "height": 1.5,
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 35
     },
     {
       "timestamp": 1798556400,
@@ -3063,16 +2247,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.6,
-      "windDirection": 304,
+      "windSpeed": 13.9,
+      "windDirection": 296,
       "windType": "Offshore",
       "swell": {
-        "height": 1.6,
-        "period": 9,
-        "direction": 128
+        "height": 1.5,
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 35
     },
     {
       "timestamp": 1798560000,
@@ -3080,16 +2264,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.6,
-      "windDirection": 304,
+      "windSpeed": 13.9,
+      "windDirection": 296,
       "windType": "Offshore",
       "swell": {
-        "height": 1.6,
-        "period": 9,
-        "direction": 127
+        "height": 1.5,
+        "period": 10,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 35
     },
     {
       "timestamp": 1798563600,
@@ -3097,16 +2281,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 12.6,
-      "windDirection": 304,
+      "windSpeed": 13.9,
+      "windDirection": 296,
       "windType": "Offshore",
       "swell": {
         "height": 1.5,
         "period": 9,
-        "direction": 124
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 35
     },
     {
       "timestamp": 1798567200,
@@ -3114,16 +2298,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 13.5,
-      "windDirection": 282,
-      "windType": "Cross",
+      "windSpeed": 9.6,
+      "windDirection": 307,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.4,
+        "height": 1.5,
         "period": 9,
-        "direction": 123
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 37
     },
     {
       "timestamp": 1798570800,
@@ -3131,16 +2315,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 13.5,
-      "windDirection": 282,
-      "windType": "Cross",
+      "windSpeed": 9.6,
+      "windDirection": 307,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.4,
-        "period": 8,
-        "direction": 123
+        "height": 1.5,
+        "period": 9,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 37
     },
     {
       "timestamp": 1798574400,
@@ -3148,50 +2332,50 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 13.5,
-      "windDirection": 282,
-      "windType": "Cross",
+      "windSpeed": 9.6,
+      "windDirection": 307,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.4,
-        "period": 8,
-        "direction": 123
+        "height": 1.5,
+        "period": 9,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
+      "airTemp": 37
     },
     {
       "timestamp": 1798578000,
       "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 14,
-      "windDirection": 276,
-      "windType": "Cross",
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 4.3,
+      "windDirection": 321,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.3,
-        "period": 8,
-        "direction": 124
+        "height": 1.6,
+        "period": 9,
+        "direction": 133
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 44
+      "airTemp": 39
     },
     {
       "timestamp": 1798581600,
       "utcOffset": -5,
-      "surfMin": 0,
-      "surfMax": 1,
-      "humanRelation": "Shin to knee",
-      "windSpeed": 14,
-      "windDirection": 276,
-      "windType": "Cross",
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 4.3,
+      "windDirection": 321,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.4,
-        "period": 8,
-        "direction": 127
+        "height": 1.5,
+        "period": 9,
+        "direction": 132
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 44
+      "airTemp": 39
     },
     {
       "timestamp": 1798585200,
@@ -3199,16 +2383,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 14,
-      "windDirection": 276,
-      "windType": "Cross",
+      "windSpeed": 4.3,
+      "windDirection": 321,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.4,
-        "period": 8,
-        "direction": 127
+        "height": 1,
+        "period": 15,
+        "direction": 129
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 44
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798588800,
@@ -3216,16 +2400,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 18.7,
-      "windDirection": 285,
+      "windSpeed": 12.2,
+      "windDirection": 12,
       "windType": "Offshore",
       "swell": {
-        "height": 1.3,
-        "period": 8,
-        "direction": 127
+        "height": 1.1,
+        "period": 15,
+        "direction": 129
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 43
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798592400,
@@ -3233,16 +2417,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 18.7,
-      "windDirection": 285,
+      "windSpeed": 12.2,
+      "windDirection": 12,
       "windType": "Offshore",
       "swell": {
-        "height": 1.3,
-        "period": 8,
-        "direction": 127
+        "height": 1.1,
+        "period": 15,
+        "direction": 129
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 43
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798596000,
@@ -3250,16 +2434,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 18.7,
-      "windDirection": 285,
+      "windSpeed": 12.2,
+      "windDirection": 12,
       "windType": "Offshore",
       "swell": {
-        "height": 1.3,
-        "period": 8,
+        "height": 1.2,
+        "period": 15,
         "direction": 128
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 43
+      "ratingKey": "FAIR",
+      "airTemp": 39
     },
     {
       "timestamp": 1798599600,
@@ -3267,16 +2451,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 16,
-      "windDirection": 282,
-      "windType": "Cross",
+      "windSpeed": 17.7,
+      "windDirection": 39,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.3,
-        "period": 8,
+        "height": 1.2,
+        "period": 14,
         "direction": 128
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "ratingKey": "FAIR",
+      "airTemp": 37
     },
     {
       "timestamp": 1798603200,
@@ -3284,16 +2468,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 16,
-      "windDirection": 282,
-      "windType": "Cross",
+      "windSpeed": 17.7,
+      "windDirection": 39,
+      "windType": "Offshore",
       "swell": {
-        "height": 1.3,
-        "period": 8,
-        "direction": 128
+        "height": 1.2,
+        "period": 14,
+        "direction": 127
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "ratingKey": "FAIR",
+      "airTemp": 37
     },
     {
       "timestamp": 1798606800,
@@ -3301,67 +2485,67 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 16,
-      "windDirection": 282,
-      "windType": "Cross",
+      "windSpeed": 17.7,
+      "windDirection": 39,
+      "windType": "Offshore",
       "swell": {
         "height": 1.3,
-        "period": 8,
-        "direction": 128
+        "period": 14,
+        "direction": 127
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 42
+      "ratingKey": "FAIR",
+      "airTemp": 37
     },
     {
       "timestamp": 1798610400,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 14.2,
-      "windDirection": 311,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 25,
+      "windDirection": 7,
       "windType": "Offshore",
       "swell": {
-        "height": 0.9,
-        "period": 13,
+        "height": 1.3,
+        "period": 14,
         "direction": 126
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "ratingKey": "FAIR",
+      "airTemp": 35
     },
     {
       "timestamp": 1798614000,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 14.2,
-      "windDirection": 311,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 25,
+      "windDirection": 7,
       "windType": "Offshore",
       "swell": {
-        "height": 0.9,
-        "period": 13,
+        "height": 1.4,
+        "period": 14,
         "direction": 126
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "ratingKey": "FAIR",
+      "airTemp": 35
     },
     {
       "timestamp": 1798617600,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 14.2,
-      "windDirection": 311,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 25,
+      "windDirection": 7,
       "windType": "Offshore",
       "swell": {
-        "height": 1,
+        "height": 1.4,
         "period": 13,
-        "direction": 126
+        "direction": 125
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 40
+      "ratingKey": "FAIR",
+      "airTemp": 35
     },
     {
       "timestamp": 1798621200,
@@ -3369,16 +2553,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 17,
-      "windDirection": 311,
+      "windSpeed": 24.2,
+      "windDirection": 359,
       "windType": "Offshore",
       "swell": {
-        "height": 1.1,
+        "height": 1.4,
         "period": 13,
-        "direction": 126
+        "direction": 125
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
+      "ratingKey": "FAIR",
+      "airTemp": 33
     },
     {
       "timestamp": 1798624800,
@@ -3386,16 +2570,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 17,
-      "windDirection": 311,
+      "windSpeed": 24.2,
+      "windDirection": 359,
       "windType": "Offshore",
       "swell": {
-        "height": 1.1,
+        "height": 1.4,
         "period": 13,
         "direction": 125
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
+      "ratingKey": "FAIR",
+      "airTemp": 33
     },
     {
       "timestamp": 1798628400,
@@ -3403,526 +2587,526 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 17,
-      "windDirection": 311,
+      "windSpeed": 24.2,
+      "windDirection": 359,
       "windType": "Offshore",
       "swell": {
-        "height": 1.1,
+        "height": 1.4,
         "period": 13,
         "direction": 124
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
+      "ratingKey": "FAIR",
+      "airTemp": 33
     },
     {
       "timestamp": 1798632000,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.5,
-      "windDirection": 313,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 24.9,
+      "windDirection": 357,
       "windType": "Offshore",
       "swell": {
-        "height": 1.1,
+        "height": 1.4,
         "period": 13,
         "direction": 124
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "ratingKey": "FAIR",
+      "airTemp": 31
     },
     {
       "timestamp": 1798635600,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.5,
-      "windDirection": 313,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 24.9,
+      "windDirection": 357,
       "windType": "Offshore",
       "swell": {
-        "height": 1.1,
+        "height": 1.4,
         "period": 13,
-        "direction": 123
+        "direction": 124
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "ratingKey": "FAIR",
+      "airTemp": 31
     },
     {
       "timestamp": 1798639200,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 17.5,
-      "windDirection": 313,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 24.9,
+      "windDirection": 357,
       "windType": "Offshore",
       "swell": {
-        "height": 1.2,
+        "height": 1.4,
         "period": 13,
-        "direction": 123
+        "direction": 124
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "ratingKey": "FAIR",
+      "airTemp": 31
     },
     {
       "timestamp": 1798642800,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 16.9,
-      "windDirection": 320,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.9,
+      "windDirection": 343,
       "windType": "Offshore",
       "swell": {
-        "height": 1.2,
-        "period": 12,
+        "height": 1.4,
+        "period": 13,
         "direction": 123
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "ratingKey": "FAIR",
+      "airTemp": 32
     },
     {
       "timestamp": 1798646400,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 16.9,
-      "windDirection": 320,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.9,
+      "windDirection": 343,
       "windType": "Offshore",
       "swell": {
-        "height": 1.2,
-        "period": 12,
-        "direction": 123
+        "height": 1.5,
+        "period": 13,
+        "direction": 125
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "ratingKey": "FAIR",
+      "airTemp": 32
     },
     {
       "timestamp": 1798650000,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 16.9,
-      "windDirection": 320,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.9,
+      "windDirection": 343,
       "windType": "Offshore",
       "swell": {
-        "height": 1.2,
+        "height": 1.5,
+        "period": 13,
+        "direction": 126
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 32
+    },
+    {
+      "timestamp": 1798653600,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 17.4,
+      "windDirection": 309,
+      "windType": "Offshore",
+      "swell": {
+        "height": 1.5,
         "period": 12,
-        "direction": 123
+        "direction": 124
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798657200,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 17.4,
+      "windDirection": 309,
+      "windType": "Offshore",
+      "swell": {
+        "height": 1.5,
+        "period": 12,
+        "direction": 125
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798660800,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 17.4,
+      "windDirection": 309,
+      "windType": "Offshore",
+      "swell": {
+        "height": 1.7,
+        "period": 12,
+        "direction": 125
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798664400,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.5,
+      "windDirection": 321,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.4,
+        "period": 12,
+        "direction": 117
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 36
+    },
+    {
+      "timestamp": 1798668000,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 23.5,
+      "windDirection": 321,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.4,
+        "period": 12,
+        "direction": 115
+      },
+      "ratingKey": "FAIR_TO_GOOD",
+      "airTemp": 36
+    },
+    {
+      "timestamp": 1798671600,
+      "utcOffset": -5,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 23.5,
+      "windDirection": 321,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.6,
+        "period": 10,
+        "direction": 117
+      },
+      "ratingKey": "FAIR_TO_GOOD",
+      "airTemp": 36
+    },
+    {
+      "timestamp": 1798675200,
+      "utcOffset": -5,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 22,
+      "windDirection": 322,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.6,
+        "period": 11,
+        "direction": 116
+      },
+      "ratingKey": "FAIR_TO_GOOD",
+      "airTemp": 35
+    },
+    {
+      "timestamp": 1798678800,
+      "utcOffset": -5,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 22,
+      "windDirection": 322,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.8,
+        "period": 10,
+        "direction": 116
+      },
+      "ratingKey": "FAIR_TO_GOOD",
+      "airTemp": 35
+    },
+    {
+      "timestamp": 1798682400,
+      "utcOffset": -5,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 22,
+      "windDirection": 322,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.8,
+        "period": 11,
+        "direction": 117
+      },
+      "ratingKey": "FAIR_TO_GOOD",
+      "airTemp": 35
+    },
+    {
+      "timestamp": 1798686000,
+      "utcOffset": -5,
+      "surfMin": 3,
+      "surfMax": 4,
+      "humanRelation": "Waist to chest",
+      "windSpeed": 20.3,
+      "windDirection": 311,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.7,
+        "period": 11,
+        "direction": 114
+      },
+      "ratingKey": "FAIR_TO_GOOD",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798689600,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 20.3,
+      "windDirection": 311,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.6,
+        "period": 9,
+        "direction": 114
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798693200,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 20.3,
+      "windDirection": 311,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.5,
+        "period": 9,
+        "direction": 113
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798696800,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 19.6,
+      "windDirection": 291,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.4,
+        "period": 10,
+        "direction": 114
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798700400,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 19.6,
+      "windDirection": 291,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.3,
+        "period": 10,
+        "direction": 115
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798704000,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to stomach",
+      "windSpeed": 19.6,
+      "windDirection": 291,
+      "windType": "Offshore",
+      "swell": {
+        "height": 2.2,
+        "period": 12,
+        "direction": 116
+      },
+      "ratingKey": "FAIR",
+      "airTemp": 34
+    },
+    {
+      "timestamp": 1798707600,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 20.2,
+      "windDirection": 273,
+      "windType": "Cross",
+      "swell": {
+        "height": 2.2,
+        "period": 12,
+        "direction": 117
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 35
+    },
+    {
+      "timestamp": 1798711200,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 20.2,
+      "windDirection": 273,
+      "windType": "Cross",
+      "swell": {
+        "height": 2.2,
+        "period": 12,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 35
+    },
+    {
+      "timestamp": 1798714800,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 20.2,
+      "windDirection": 273,
+      "windType": "Cross",
+      "swell": {
+        "height": 2.2,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 35
+    },
+    {
+      "timestamp": 1798718400,
+      "utcOffset": -5,
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.3,
+      "windDirection": 270,
+      "windType": "Cross",
+      "swell": {
+        "height": 2.2,
+        "period": 11,
+        "direction": 120
       },
       "ratingKey": "POOR_TO_FAIR",
       "airTemp": 37
     },
     {
-      "timestamp": 1798653600,
+      "timestamp": 1798722000,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 13.3,
-      "windDirection": 330,
-      "windType": "Offshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.3,
+      "windDirection": 270,
+      "windType": "Cross",
       "swell": {
-        "height": 1.2,
-        "period": 12,
-        "direction": 123
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1798657200,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 13.3,
-      "windDirection": 330,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 12,
-        "direction": 123
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1798660800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 13.3,
-      "windDirection": 330,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 12,
-        "direction": 123
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 39
-    },
-    {
-      "timestamp": 1798664400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11.2,
-      "windDirection": 327,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 12,
-        "direction": 123
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
-    },
-    {
-      "timestamp": 1798668000,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11.2,
-      "windDirection": 327,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
-    },
-    {
-      "timestamp": 1798671600,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11.2,
-      "windDirection": 327,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 41
-    },
-    {
-      "timestamp": 1798675200,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 18.9,
-      "windDirection": 338,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 122
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
-    },
-    {
-      "timestamp": 1798678800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 18.9,
-      "windDirection": 338,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
-    },
-    {
-      "timestamp": 1798682400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 18.9,
-      "windDirection": 338,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
-    },
-    {
-      "timestamp": 1798686000,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.2,
-      "windDirection": 0,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.2,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 36
-    },
-    {
-      "timestamp": 1798689600,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.2,
-      "windDirection": 0,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 36
-    },
-    {
-      "timestamp": 1798693200,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.2,
-      "windDirection": 0,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 36
-    },
-    {
-      "timestamp": 1798696800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.4,
-      "windDirection": 13,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 35
-    },
-    {
-      "timestamp": 1798700400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.4,
-      "windDirection": 13,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.4,
-        "period": 11,
-        "direction": 121
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 35
-    },
-    {
-      "timestamp": 1798704000,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10.4,
-      "windDirection": 13,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.5,
-        "period": 11,
+        "height": 2.4,
+        "period": 10,
         "direction": 126
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 35
-    },
-    {
-      "timestamp": 1798707600,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 18,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 120
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
-    },
-    {
-      "timestamp": 1798711200,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 18,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 120
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
-    },
-    {
-      "timestamp": 1798714800,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 18,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
-    },
-    {
-      "timestamp": 1798718400,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.7,
-      "windDirection": 13,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
-    },
-    {
-      "timestamp": 1798722000,
-      "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.7,
-      "windDirection": 13,
-      "windType": "Offshore",
-      "swell": {
-        "height": 1.3,
-        "period": 11,
-        "direction": 119
-      },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
+      "airTemp": 37
     },
     {
       "timestamp": 1798725600,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 12.7,
-      "windDirection": 13,
-      "windType": "Offshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.3,
+      "windDirection": 270,
+      "windType": "Cross",
       "swell": {
-        "height": 1.3,
+        "height": 2.3,
         "period": 10,
-        "direction": 119
+        "direction": 125
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
+      "airTemp": 37
     },
     {
       "timestamp": 1798729200,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11,
-      "windDirection": 8,
-      "windType": "Offshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.6,
+      "windDirection": 266,
+      "windType": "Cross",
       "swell": {
-        "height": 1.3,
+        "height": 2.2,
         "period": 10,
-        "direction": 120
+        "direction": 126
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
+      "airTemp": 38
     },
     {
       "timestamp": 1798732800,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11,
-      "windDirection": 8,
-      "windType": "Offshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.6,
+      "windDirection": 266,
+      "windType": "Cross",
       "swell": {
-        "height": 1.3,
+        "height": 2.1,
         "period": 10,
-        "direction": 120
+        "direction": 126
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
+      "airTemp": 38
     },
     {
       "timestamp": 1798736400,
       "utcOffset": -5,
-      "surfMin": 1,
-      "surfMax": 2,
-      "humanRelation": "Knee to thigh",
-      "windSpeed": 11,
-      "windDirection": 8,
-      "windType": "Offshore",
+      "surfMin": 2,
+      "surfMax": 3,
+      "humanRelation": "Thigh to waist",
+      "windSpeed": 23.6,
+      "windDirection": 266,
+      "windType": "Cross",
       "swell": {
-        "height": 1.4,
+        "height": 2,
         "period": 10,
-        "direction": 120
+        "direction": 126
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 33
+      "airTemp": 38
     },
     {
       "timestamp": 1798740000,
@@ -3930,16 +3114,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 11.5,
-      "windDirection": 4,
-      "windType": "Offshore",
+      "windSpeed": 26.2,
+      "windDirection": 272,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
-        "direction": 124
+        "height": 1.8,
+        "period": 11,
+        "direction": 121
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 35
+      "airTemp": 42
     },
     {
       "timestamp": 1798743600,
@@ -3947,16 +3131,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 11.5,
-      "windDirection": 4,
-      "windType": "Offshore",
+      "windSpeed": 26.2,
+      "windDirection": 272,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
-        "direction": 123
+        "height": 1.7,
+        "period": 11,
+        "direction": 121
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 35
+      "airTemp": 42
     },
     {
       "timestamp": 1798747200,
@@ -3964,16 +3148,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 11.5,
-      "windDirection": 4,
-      "windType": "Offshore",
+      "windSpeed": 26.2,
+      "windDirection": 272,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
+        "height": 1.6,
+        "period": 11,
         "direction": 122
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 35
+      "airTemp": 42
     },
     {
       "timestamp": 1798750800,
@@ -3981,16 +3165,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 8.9,
-      "windDirection": 11,
-      "windType": "Offshore",
+      "windSpeed": 25.3,
+      "windDirection": 271,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
-        "direction": 119
+        "height": 1.6,
+        "period": 11,
+        "direction": 123
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 44
     },
     {
       "timestamp": 1798754400,
@@ -3998,16 +3182,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 8.9,
-      "windDirection": 11,
-      "windType": "Offshore",
+      "windSpeed": 25.3,
+      "windDirection": 271,
+      "windType": "Cross",
       "swell": {
-        "height": 1.4,
-        "period": 10,
-        "direction": 119
+        "height": 1.5,
+        "period": 11,
+        "direction": 122
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 44
     },
     {
       "timestamp": 1798758000,
@@ -4015,16 +3199,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 8.9,
-      "windDirection": 11,
-      "windType": "Offshore",
+      "windSpeed": 25.3,
+      "windDirection": 271,
+      "windType": "Cross",
       "swell": {
-        "height": 1.4,
-        "period": 10,
-        "direction": 118
+        "height": 1.5,
+        "period": 11,
+        "direction": 122
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "airTemp": 44
     },
     {
       "timestamp": 1798761600,
@@ -4032,16 +3216,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 31,
-      "windType": "Offshore",
+      "windSpeed": 25.1,
+      "windDirection": 264,
+      "windType": "Cross",
       "swell": {
         "height": 1.4,
-        "period": 10,
-        "direction": 118
+        "period": 11,
+        "direction": 121
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "ratingKey": "POOR",
+      "airTemp": 43
     },
     {
       "timestamp": 1798765200,
@@ -4049,16 +3233,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 31,
-      "windType": "Offshore",
+      "windSpeed": 25.1,
+      "windDirection": 264,
+      "windType": "Cross",
       "swell": {
         "height": 1.4,
-        "period": 10,
-        "direction": 119
+        "period": 11,
+        "direction": 121
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "ratingKey": "POOR",
+      "airTemp": 43
     },
     {
       "timestamp": 1798768800,
@@ -4066,16 +3250,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 10,
-      "windDirection": 31,
-      "windType": "Offshore",
+      "windSpeed": 25.1,
+      "windDirection": 264,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
-        "direction": 119
+        "height": 1.4,
+        "period": 11,
+        "direction": 122
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 38
+      "ratingKey": "POOR",
+      "airTemp": 43
     },
     {
       "timestamp": 1798772400,
@@ -4083,16 +3267,16 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 6.9,
-      "windDirection": 37,
-      "windType": "Offshore",
+      "windSpeed": 24.4,
+      "windDirection": 270,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
-        "direction": 119
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
       },
-      "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "ratingKey": "POOR",
+      "airTemp": 41
     },
     {
       "timestamp": 1798776000,
@@ -4100,56 +3284,837 @@
       "surfMin": 1,
       "surfMax": 2,
       "humanRelation": "Knee to thigh",
-      "windSpeed": 6.9,
-      "windDirection": 37,
-      "windType": "Offshore",
+      "windSpeed": 24.4,
+      "windDirection": 270,
+      "windType": "Cross",
       "swell": {
-        "height": 1.5,
-        "period": 10,
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
+      },
+      "ratingKey": "POOR",
+      "airTemp": 41
+    },
+    {
+      "timestamp": 1798779600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 24.4,
+      "windDirection": 270,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
+      },
+      "ratingKey": "POOR",
+      "airTemp": 41
+    },
+    {
+      "timestamp": 1798783200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 21.7,
+      "windDirection": 274,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
+      },
+      "ratingKey": "POOR",
+      "airTemp": 40
+    },
+    {
+      "timestamp": 1798786800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 21.7,
+      "windDirection": 274,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
+      },
+      "ratingKey": "POOR",
+      "airTemp": 40
+    },
+    {
+      "timestamp": 1798790400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 21.7,
+      "windDirection": 274,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
+      },
+      "ratingKey": "POOR",
+      "airTemp": 40
+    },
+    {
+      "timestamp": 1798794000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 20.6,
+      "windDirection": 274,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798797600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 20.6,
+      "windDirection": 274,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 13,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798801200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 20.6,
+      "windDirection": 274,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 13,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798804800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 19.8,
+      "windDirection": 275,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 13,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798808400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 19.8,
+      "windDirection": 275,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 13,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798812000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 19.8,
+      "windDirection": 275,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 13,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 39
+    },
+    {
+      "timestamp": 1798815600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 17.6,
+      "windDirection": 273,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 13,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 40
+    },
+    {
+      "timestamp": 1798819200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 17.6,
+      "windDirection": 273,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 40
+    },
+    {
+      "timestamp": 1798822800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 17.6,
+      "windDirection": 273,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 40
+    },
+    {
+      "timestamp": 1798826400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.9,
+      "windDirection": 268,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
+    },
+    {
+      "timestamp": 1798830000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.9,
+      "windDirection": 268,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 121
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
+    },
+    {
+      "timestamp": 1798833600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.9,
+      "windDirection": 268,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
+    },
+    {
+      "timestamp": 1798837200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 18.7,
+      "windDirection": 255,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 46
+    },
+    {
+      "timestamp": 1798840800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 18.7,
+      "windDirection": 255,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 12,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 46
+    },
+    {
+      "timestamp": 1798844400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 18.7,
+      "windDirection": 255,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 46
+    },
+    {
+      "timestamp": 1798848000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 19,
+      "windDirection": 266,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 45
+    },
+    {
+      "timestamp": 1798851600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 19,
+      "windDirection": 266,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 45
+    },
+    {
+      "timestamp": 1798855200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 19,
+      "windDirection": 266,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 45
+    },
+    {
+      "timestamp": 1798858800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.7,
+      "windDirection": 250,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
+    },
+    {
+      "timestamp": 1798862400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.7,
+      "windDirection": 250,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
+    },
+    {
+      "timestamp": 1798866000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.7,
+      "windDirection": 250,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 44
+    },
+    {
+      "timestamp": 1798869600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.3,
+      "windDirection": 270,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798873200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.3,
+      "windDirection": 270,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798876800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 16.3,
+      "windDirection": 270,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798880400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 13.6,
+      "windDirection": 262,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798884000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 13.6,
+      "windDirection": 262,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798887600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 13.6,
+      "windDirection": 262,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798891200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 13.5,
+      "windDirection": 252,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 120
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798894800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 13.5,
+      "windDirection": 252,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
         "direction": 119
       },
       "ratingKey": "POOR_TO_FAIR",
-      "airTemp": 37
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798898400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 13.5,
+      "windDirection": 252,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798902000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 10.9,
+      "windDirection": 249,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798905600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 10.9,
+      "windDirection": 249,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798909200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 10.9,
+      "windDirection": 249,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 43
+    },
+    {
+      "timestamp": 1798912800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 8,
+      "windDirection": 224,
+      "windType": "Onshore",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 45
+    },
+    {
+      "timestamp": 1798916400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 8,
+      "windDirection": 224,
+      "windType": "Onshore",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 45
+    },
+    {
+      "timestamp": 1798920000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 8,
+      "windDirection": 224,
+      "windType": "Onshore",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 119
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 45
+    },
+    {
+      "timestamp": 1798923600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 4.4,
+      "windDirection": 227,
+      "windType": "Onshore",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 118
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
+    },
+    {
+      "timestamp": 1798927200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 4.4,
+      "windDirection": 227,
+      "windType": "Onshore",
+      "swell": {
+        "height": 1.3,
+        "period": 11,
+        "direction": 118
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
+    },
+    {
+      "timestamp": 1798930800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 4.4,
+      "windDirection": 227,
+      "windType": "Onshore",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 118
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
+    },
+    {
+      "timestamp": 1798934400,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 7.3,
+      "windDirection": 257,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 118
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
+    },
+    {
+      "timestamp": 1798938000,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 7.3,
+      "windDirection": 257,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 118
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
+    },
+    {
+      "timestamp": 1798941600,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 7.3,
+      "windDirection": 257,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 118
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 48
+    },
+    {
+      "timestamp": 1798945200,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 8.1,
+      "windDirection": 255,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 117
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 47
+    },
+    {
+      "timestamp": 1798948800,
+      "utcOffset": -5,
+      "surfMin": 1,
+      "surfMax": 2,
+      "humanRelation": "Knee to thigh",
+      "windSpeed": 8.1,
+      "windDirection": 255,
+      "windType": "Cross",
+      "swell": {
+        "height": 1.4,
+        "period": 11,
+        "direction": 117
+      },
+      "ratingKey": "POOR_TO_FAIR",
+      "airTemp": 47
     }
   ],
   "tides": [
     {
-      "timestamp": 1797934272,
-      "type": "HIGH",
-      "height": 5.5
-    },
-    {
-      "timestamp": 1797958406,
-      "type": "LOW",
-      "height": -0.5
-    },
-    {
-      "timestamp": 1797979616,
-      "type": "HIGH",
-      "height": 4.4
-    },
-    {
-      "timestamp": 1798001261,
-      "type": "LOW",
-      "height": -0.5
-    },
-    {
-      "timestamp": 1798023877,
-      "type": "HIGH",
-      "height": 5.7
-    },
-    {
-      "timestamp": 1798048077,
-      "type": "LOW",
-      "height": -0.7
-    },
-    {
-      "timestamp": 1798069236,
-      "type": "HIGH",
-      "height": 4.5
-    },
-    {
-      "timestamp": 1798091024,
+      "timestamp": 1798091022,
       "type": "LOW",
       "height": -0.7
     },
@@ -4322,6 +4287,46 @@
       "timestamp": 1798853961,
       "type": "LOW",
       "height": 0.2
+    },
+    {
+      "timestamp": 1798876416,
+      "type": "HIGH",
+      "height": 4.5
+    },
+    {
+      "timestamp": 1798899990,
+      "type": "LOW",
+      "height": 0.4
+    },
+    {
+      "timestamp": 1798920761,
+      "type": "HIGH",
+      "height": 3.6
+    },
+    {
+      "timestamp": 1798943387,
+      "type": "LOW",
+      "height": 0.3
+    },
+    {
+      "timestamp": 1798966082,
+      "type": "HIGH",
+      "height": 4.6
+    },
+    {
+      "timestamp": 1798989464,
+      "type": "LOW",
+      "height": 0.3
+    },
+    {
+      "timestamp": 1799010643,
+      "type": "HIGH",
+      "height": 3.5
+    },
+    {
+      "timestamp": 1799032631,
+      "type": "LOW",
+      "height": 0.3
     }
   ]
 }
